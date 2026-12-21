@@ -1,0 +1,1037 @@
+id,name,gender,category,year,share,birth_date,birth_year,death_date,born_country
+160,Jacobus H. van 't Hoff,male,Chemistry,1901,1,1852-08-30,1852,1911-03-01,Netherlands
+569,Sully Prudhomme,male,Literature,1901,1,1839-03-16,1839,1907-09-07,France
+463,Frédéric Passy,male,Peace,1901,1/2,1822-05-20,1822,1912-06-12,France
+462,Henry Dunant,male,Peace,1901,1/2,1828-05-08,1828,1910-10-30,Switzerland
+1,Wilhelm Conrad Röntgen,male,Physics,1901,1,1845-03-27,1845,1923-02-10,Germany
+293,Emil von Behring,male,Physiology or Medicine,1901,1,1854-03-15,1854,1917-03-31,Poland
+161,Emil Fischer,male,Chemistry,1902,1,1852-10-09,1852,1919-07-15,Germany
+571,Theodor Mommsen,male,Literature,1902,1,1817-11-30,1817,1903-11-01,Germany
+465,Albert Gobat,male,Peace,1902,1/2,1843-05-21,1843,1914-03-16,Switzerland
+464,Élie Ducommun,male,Peace,1902,1/2,1833-02-19,1833,1906-12-07,Switzerland
+2,Hendrik A. Lorentz,male,Physics,1902,1/2,1853-07-18,1853,1928-02-04,Netherlands
+3,Pieter Zeeman,male,Physics,1902,1/2,1865-05-25,1865,1943-10-09,Netherlands
+294,Ronald Ross,male,Physiology or Medicine,1902,1,1857-05-13,1857,1932-09-16,India
+162,Svante Arrhenius,male,Chemistry,1903,1,1859-02-19,1859,1927-10-02,Sweden
+572,Bjørnstjerne Bjørnson,male,Literature,1903,1,1832-12-08,1832,1910-04-26,Norway
+466,Randal Cremer,male,Peace,1903,1,1828-03-18,1828,1908-07-22,United Kingdom
+4,Henri Becquerel,male,Physics,1903,1/2,1852-12-15,1852,1908-08-25,France
+6,Marie Curie,female,Physics,1903,1/4,1867-11-07,1867,1934-07-04,Poland
+5,Pierre Curie,male,Physics,1903,1/4,1859-05-15,1859,1906-04-19,France
+295,Niels Ryberg Finsen,male,Physiology or Medicine,1903,1,1860-12-15,1860,1904-09-24,Denmark
+163,Sir William Ramsay,male,Chemistry,1904,1,1852-10-02,1852,1916-07-23,United Kingdom
+573,Frédéric Mistral,male,Literature,1904,1/2,1830-09-08,1830,1914-03-25,France
+574,José Echegaray,male,Literature,1904,1/2,1832-04-19,1832,1916-09-04,Spain
+467,Institute of International Law,org,Peace,1904,1,,,,
+8,Lord Rayleigh,male,Physics,1904,1,1842-11-12,1842,1919-06-30,United Kingdom
+296,Ivan Pavlov,male,Physiology or Medicine,1904,1,1849-09-14,1849,1936-02-27,Russia
+164,Adolf von Baeyer,male,Chemistry,1905,1,1835-10-31,1835,1917-08-20,Germany
+575,Henryk Sienkiewicz,male,Literature,1905,1,1846-05-05,1846,1916-11-15,Poland
+468,Bertha von Suttner,female,Peace,1905,1,1843-06-09,1843,1914-06-21,Czech Republic
+9,Philipp Lenard,male,Physics,1905,1,1862-06-07,1862,1947-05-20,Slovakia
+297,Robert Koch,male,Physiology or Medicine,1905,1,1843-12-11,1843,1910-05-27,Germany
+165,Henri Moissan,male,Chemistry,1906,1,1852-09-28,1852,1907-02-20,France
+576,Giosuè Carducci,male,Literature,1906,1,1835-07-27,1835,1907-02-16,Italy
+470,Theodore Roosevelt,male,Peace,1906,1,1858-10-27,1858,1919-01-06,USA
+10,J.J. Thomson,male,Physics,1906,1,1856-12-18,1856,1940-08-30,United Kingdom
+298,Camillo Golgi,male,Physiology or Medicine,1906,1/2,1843-07-07,1843,1926-01-21,Italy
+299,Santiago Ramón y Cajal,male,Physiology or Medicine,1906,1/2,1852-05-01,1852,1934-10-17,Spain
+166,Eduard Buchner,male,Chemistry,1907,1,1860-05-20,1860,1917-08-13,Germany
+577,Rudyard Kipling,male,Literature,1907,1,1865-12-30,1865,1936-01-18,India
+471,Ernesto Teodoro Moneta,male,Peace,1907,1/2,1833-09-20,1833,1918-02-10,Italy
+472,Louis Renault,male,Peace,1907,1/2,1843-05-21,1843,1918-02-08,France
+11,Albert A. Michelson,male,Physics,1907,1,1852-12-19,1852,1931-05-09,Poland
+300,Alphonse Laveran,male,Physiology or Medicine,1907,1,1845-06-18,1845,1922-05-18,France
+167,Ernest Rutherford,male,Chemistry,1908,1,1871-08-30,1871,1937-10-19,New Zealand
+578,Rudolf Eucken,male,Literature,1908,1,1846-01-05,1846,1926-09-14,Germany
+474,Fredrik Bajer,male,Peace,1908,1/2,1837-04-21,1837,1922-01-22,Denmark
+473,Klas Pontus Arnoldson,male,Peace,1908,1/2,1844-10-27,1844,1916-02-20,Sweden
+12,Gabriel Lippmann,male,Physics,1908,1,1845-08-16,1845,1921-07-13,Luxembourg
+301,Ilya Mechnikov,male,Physiology or Medicine,1908,1/2,1845-05-15,1845,1916-07-15,Ukraine
+302,Paul Ehrlich,male,Physiology or Medicine,1908,1/2,1854-03-14,1854,1915-08-20,Poland
+168,Wilhelm Ostwald,male,Chemistry,1909,1,1853-09-02,1853,1932-04-04,Latvia
+579,Selma Lagerlöf,female,Literature,1909,1,1858-11-20,1858,1940-03-16,Sweden
+475,Auguste Beernaert,male,Peace,1909,1/2,1829-07-26,1829,1912-10-06,Belgium
+476,Paul Henri d'Estournelles de Constant,male,Peace,1909,1/2,1852-11-22,1852,1924-05-15,France
+14,Ferdinand Braun,male,Physics,1909,1/2,1850-06-06,1850,1918-04-20,Germany
+13,Guglielmo Marconi,male,Physics,1909,1/2,1874-04-25,1874,1937-07-20,Italy
+303,Theodor Kocher,male,Physiology or Medicine,1909,1,1841-08-25,1841,1917-07-27,Switzerland
+169,Otto Wallach,male,Chemistry,1910,1,1847-03-27,1847,1931-02-26,Russia
+580,Paul Heyse,male,Literature,1910,1,1830-03-15,1830,1914-04-02,Germany
+477,Permanent International Peace Bureau,org,Peace,1910,1,,,,
+15,Johannes Diderik van der Waals,male,Physics,1910,1,1837-11-23,1837,1923-03-08,Netherlands
+304,Albrecht Kossel,male,Physiology or Medicine,1910,1,1853-09-16,1853,1927-07-05,Germany
+6,Marie Curie,female,Chemistry,1911,1,1867-11-07,1867,1934-07-04,Poland
+581,Maurice Maeterlinck,male,Literature,1911,1,1862-08-29,1862,1949-05-06,Belgium
+479,Alfred Fried,male,Peace,1911,1/2,1864-11-11,1864,1921-05-04,Austria
+478,Tobias Asser,male,Peace,1911,1/2,1838-04-28,1838,1913-07-29,Netherlands
+16,Wilhelm Wien,male,Physics,1911,1,1864-01-13,1864,1928-08-30,Russia
+305,Allvar Gullstrand,male,Physiology or Medicine,1911,1,1862-06-05,1862,1930-07-28,Sweden
+173,Paul Sabatier,male,Chemistry,1912,1/2,1854-11-05,1854,1941-08-14,France
+172,Victor Grignard,male,Chemistry,1912,1/2,1871-05-06,1871,1935-12-13,France
+582,Gerhart Hauptmann,male,Literature,1912,1,1862-11-15,1862,1946-06-06,Poland
+480,Elihu Root,male,Peace,1912,1,1845-02-15,1845,1937-02-07,USA
+17,Gustaf Dalén,male,Physics,1912,1,1869-11-30,1869,1937-12-09,Sweden
+306,Alexis Carrel,male,Physiology or Medicine,1912,1,1873-06-28,1873,1944-11-05,France
+174,Alfred Werner,male,Chemistry,1913,1,1866-12-12,1866,1919-11-15,France
+583,Rabindranath Tagore,male,Literature,1913,1,1861-05-07,1861,1941-08-07,India
+481,Henri La Fontaine,male,Peace,1913,1,1854-04-22,1854,1943-05-14,Belgium
+18,Heike Kamerlingh Onnes,male,Physics,1913,1,1853-09-21,1853,1926-02-21,Netherlands
+307,Charles Richet,male,Physiology or Medicine,1913,1,1850-08-26,1850,1935-12-04,France
+175,Theodore W. Richards,male,Chemistry,1914,1,1868-01-31,1868,1928-04-02,USA
+19,Max von Laue,male,Physics,1914,1,1879-10-09,1879,1960-04-23,Germany
+308,Robert Bárány,male,Physiology or Medicine,1914,1,1876-04-22,1876,1936-04-08,Austria
+176,Richard Willstätter,male,Chemistry,1915,1,1872-08-13,1872,1942-08-03,Germany
+584,Romain Rolland,male,Literature,1915,1,1866-01-29,1866,1944-12-30,France
+21,Lawrence Bragg,male,Physics,1915,1/2,1890-03-31,1890,1971-07-01,Australia
+20,William Bragg,male,Physics,1915,1/2,1862-07-02,1862,1942-03-12,United Kingdom
+585,Verner von Heidenstam,male,Literature,1916,1,1859-07-06,1859,1940-05-20,Sweden
+587,Henrik Pontoppidan,male,Literature,1917,1/2,1857-07-24,1857,1943-08-21,Denmark
+586,Karl Gjellerup,male,Literature,1917,1/2,1857-06-02,1857,1919-10-11,Denmark
+482,International Committee of the Red Cross,org,Peace,1917,1,,,,
+22,Charles Glover Barkla,male,Physics,1917,1,1877-06-07,1877,1944-10-23,United Kingdom
+177,Fritz Haber,male,Chemistry,1918,1,1868-12-09,1868,1934-01-29,Poland
+23,Max Planck,male,Physics,1918,1,1858-04-23,1858,1947-10-04,Germany
+588,Carl Spitteler,male,Literature,1919,1,1845-04-24,1845,1924-12-29,Switzerland
+483,Woodrow Wilson,male,Peace,1919,1,1856-12-28,1856,1924-02-03,USA
+24,Johannes Stark,male,Physics,1919,1,1874-04-15,1874,1957-06-21,Germany
+309,Jules Bordet,male,Physiology or Medicine,1919,1,1870-06-13,1870,1961-04-06,Belgium
+178,Walther Nernst,male,Chemistry,1920,1,1864-06-25,1864,1941-11-18,Poland
+589,Knut Hamsun,male,Literature,1920,1,1859-08-04,1859,1952-02-19,Norway
+484,Léon Bourgeois,male,Peace,1920,1,1851-05-21,1851,1925-09-29,France
+25,Charles Edouard Guillaume,male,Physics,1920,1,1861-02-15,1861,1938-06-13,Switzerland
+310,August Krogh,male,Physiology or Medicine,1920,1,1874-11-15,1874,1949-09-13,Denmark
+179,Frederick Soddy,male,Chemistry,1921,1,1877-09-02,1877,1956-09-22,United Kingdom
+590,Anatole France,male,Literature,1921,1,1844-04-16,1844,1924-10-12,France
+486,Christian Lange,male,Peace,1921,1/2,1869-09-17,1869,1938-12-11,Norway
+485,Hjalmar Branting,male,Peace,1921,1/2,1860-11-23,1860,1925-02-24,Sweden
+26,Albert Einstein,male,Physics,1921,1,1879-03-14,1879,1955-04-18,Germany
+180,Francis W. Aston,male,Chemistry,1922,1,1877-09-01,1877,1945-11-20,United Kingdom
+592,Jacinto Benavente,male,Literature,1922,1,1866-08-12,1866,1954-07-14,Spain
+487,Fridtjof Nansen,male,Peace,1922,1,1861-10-10,1861,1930-05-13,Norway
+27,Niels Bohr,male,Physics,1922,1,1885-10-07,1885,1962-11-18,Denmark
+311,Archibald V. Hill,male,Physiology or Medicine,1922,1/2,1886-09-26,1886,1977-06-03,United Kingdom
+312,Otto Meyerhof,male,Physiology or Medicine,1922,1/2,1884-04-12,1884,1951-10-06,Germany
+181,Fritz Pregl,male,Chemistry,1923,1,1869-09-03,1869,1930-12-13,Slovenia
+593,William Butler Yeats,male,Literature,1923,1,1865-06-13,1865,1939-01-28,Ireland
+28,Robert A. Millikan,male,Physics,1923,1,1868-03-22,1868,1953-12-19,USA
+313,Frederick G. Banting,male,Physiology or Medicine,1923,1/2,1891-11-14,1891,1941-02-21,Canada
+314,John Macleod,male,Physiology or Medicine,1923,1/2,1876-09-06,1876,1935-03-16,United Kingdom
+594,Władysław Reymont,male,Literature,1924,1,1867-05-07,1867,1925-12-05,Poland
+29,Manne Siegbahn,male,Physics,1924,1,1886-12-03,1886,1978-09-26,Sweden
+315,Willem Einthoven,male,Physiology or Medicine,1924,1,1860-05-21,1860,1927-09-29,Indonesia
+182,Richard Zsigmondy,male,Chemistry,1925,1,1865-04-01,1865,1929-09-24,Austria
+596,George Bernard Shaw,male,Literature,1925,1,1856-07-26,1856,1950-11-02,Ireland
+489,Charles G. Dawes,male,Peace,1925,1/2,1865-08-27,1865,1951-04-23,USA
+488,Sir Austen Chamberlain,male,Peace,1925,1/2,1863-10-16,1863,1937-03-16,United Kingdom
+31,Gustav Hertz,male,Physics,1925,1/2,1887-07-22,1887,1975-10-30,Germany
+30,James Franck,male,Physics,1925,1/2,1882-08-26,1882,1964-05-21,Germany
+183,The Svedberg,male,Chemistry,1926,1,1884-08-30,1884,1971-02-25,Sweden
+597,Grazia Deledda,female,Literature,1926,1,1871-09-27,1871,1936-08-15,Italy
+490,Aristide Briand,male,Peace,1926,1/2,1862-03-28,1862,1932-03-07,France
+491,Gustav Stresemann,male,Peace,1926,1/2,1878-05-10,1878,1929-10-03,Germany
+32,Jean Baptiste Perrin,male,Physics,1926,1,1870-09-30,1870,1942-04-17,France
+316,Johannes Fibiger,male,Physiology or Medicine,1926,1,1867-04-23,1867,1928-01-30,Denmark
+184,Heinrich Wieland,male,Chemistry,1927,1,1877-06-04,1877,1957-08-05,Germany
+600,Henri Bergson,male,Literature,1927,1,1859-10-18,1859,1941-01-04,France
+492,Ferdinand Buisson,male,Peace,1927,1/2,1841-12-20,1841,1932-02-16,France
+493,Ludwig Quidde,male,Peace,1927,1/2,1858-03-23,1858,1941-03-04,Germany
+33,Arthur H. Compton,male,Physics,1927,1/2,1892-09-10,1892,1962-03-15,USA
+34,C.T.R. Wilson,male,Physics,1927,1/2,1869-02-14,1869,1959-11-15,United Kingdom
+317,Julius Wagner-Jauregg,male,Physiology or Medicine,1927,1,1857-03-07,1857,1940-09-27,Austria
+185,Adolf Windaus,male,Chemistry,1928,1,1876-12-25,1876,1959-06-09,Germany
+601,Sigrid Undset,female,Literature,1928,1,1882-05-20,1882,1949-06-10,Denmark
+35,Owen Willans Richardson,male,Physics,1928,1,1879-04-26,1879,1959-02-15,United Kingdom
+318,Charles Nicolle,male,Physiology or Medicine,1928,1,1866-09-21,1866,1936-02-28,France
+186,Arthur Harden,male,Chemistry,1929,1/2,1865-10-12,1865,1940-06-17,United Kingdom
+187,Hans von Euler-Chelpin,male,Chemistry,1929,1/2,1873-02-15,1873,1964-11-06,Germany
+602,Thomas Mann,male,Literature,1929,1,1875-06-06,1875,1955-08-12,Germany
+494,Frank B. Kellogg,male,Peace,1929,1,1856-12-22,1856,1937-12-21,USA
+36,Louis de Broglie,male,Physics,1929,1,1892-08-15,1892,1987-03-19,France
+319,Christiaan Eijkman,male,Physiology or Medicine,1929,1/2,1858-08-11,1858,1930-11-05,Netherlands
+320,Sir Frederick Hopkins,male,Physiology or Medicine,1929,1/2,1861-06-20,1861,1947-05-16,United Kingdom
+188,Hans Fischer,male,Chemistry,1930,1,1881-07-27,1881,1945-03-31,Germany
+603,Sinclair Lewis,male,Literature,1930,1,1885-02-07,1885,1951-01-10,USA
+495,Nathan Söderblom,male,Peace,1930,1,1866-01-15,1866,1931-07-12,Sweden
+37,Sir Chandrasekhara Venkata Raman,male,Physics,1930,1,1888-11-07,1888,1970-11-21,India
+321,Karl Landsteiner,male,Physiology or Medicine,1930,1,1868-06-14,1868,1943-06-26,Austria
+189,Carl Bosch,male,Chemistry,1931,1/2,1874-08-27,1874,1940-04-26,Germany
+190,Friedrich Bergius,male,Chemistry,1931,1/2,1884-10-11,1884,1949-03-30,Poland
+604,Erik Axel Karlfeldt,male,Literature,1931,1,1864-07-20,1864,1931-04-08,Sweden
+496,Jane Addams,female,Peace,1931,1/2,1860-09-06,1860,1935-05-21,USA
+497,Nicholas Murray Butler,male,Peace,1931,1/2,1862-04-02,1862,1947-12-07,USA
+322,Otto Warburg,male,Physiology or Medicine,1931,1,1883-10-08,1883,1970-08-01,Germany
+191,Irving Langmuir,male,Chemistry,1932,1,1881-01-31,1881,1957-08-16,USA
+605,John Galsworthy,male,Literature,1932,1,1867-08-14,1867,1933-01-31,United Kingdom
+38,Werner Heisenberg,male,Physics,1932,1,1901-12-05,1901,1976-02-01,Germany
+324,Edgar Adrian,male,Physiology or Medicine,1932,1/2,1889-11-30,1889,1977-08-08,United Kingdom
+323,Sir Charles Sherrington,male,Physiology or Medicine,1932,1/2,1857-11-27,1857,1952-03-04,United Kingdom
+606,Ivan Bunin,male,Literature,1933,1,1870-10-22,1870,1953-11-08,Russia
+498,Sir Norman Angell,male,Peace,1933,1,1872-12-26,1872,1967-10-07,United Kingdom
+39,Erwin Schrödinger,male,Physics,1933,1/2,1887-08-12,1887,1961-01-04,Austria
+40,Paul A.M. Dirac,male,Physics,1933,1/2,1902-08-08,1902,1984-10-20,United Kingdom
+325,Thomas H. Morgan,male,Physiology or Medicine,1933,1,1866-09-25,1866,1945-12-04,USA
+192,Harold C. Urey,male,Chemistry,1934,1,1893-04-29,1893,1981-01-05,USA
+607,Luigi Pirandello,male,Literature,1934,1,1867-06-28,1867,1936-12-10,Italy
+499,Arthur Henderson,male,Peace,1934,1,1863-09-13,1863,1935-10-20,United Kingdom
+326,George H. Whipple,male,Physiology or Medicine,1934,1/3,1878-08-28,1878,1976-02-01,USA
+327,George R. Minot,male,Physiology or Medicine,1934,1/3,1885-12-02,1885,1950-02-25,USA
+328,William P. Murphy,male,Physiology or Medicine,1934,1/3,1892-02-06,1892,1987-10-09,USA
+193,Frédéric Joliot,male,Chemistry,1935,1/2,1900-03-19,1900,1958-08-14,France
+194,Irène Joliot-Curie,female,Chemistry,1935,1/2,1897-09-12,1897,1956-03-17,France
+500,Carl von Ossietzky,male,Peace,1935,1,1889-10-03,1889,1938-05-04,Germany
+41,James Chadwick,male,Physics,1935,1,1891-10-20,1891,1974-07-24,United Kingdom
+329,Hans Spemann,male,Physiology or Medicine,1935,1,1869-06-27,1869,1941-09-12,Germany
+195,Peter Debye,male,Chemistry,1936,1,1884-03-24,1884,1966-11-02,Netherlands
+608,Eugene O'Neill,male,Literature,1936,1,1888-10-16,1888,1953-11-27,USA
+501,Carlos Saavedra Lamas,male,Peace,1936,1,1878-11-01,1878,1959-05-05,Argentina
+43,Carl D. Anderson,male,Physics,1936,1/2,1905-09-03,1905,1991-01-11,USA
+42,Victor F. Hess,male,Physics,1936,1/2,1883-06-24,1883,1964-12-17,Austria
+331,Otto Loewi,male,Physiology or Medicine,1936,1/2,1873-06-03,1873,1961-12-25,Germany
+330,Sir Henry Dale,male,Physiology or Medicine,1936,1/2,1875-06-09,1875,1968-07-23,United Kingdom
+196,Norman Haworth,male,Chemistry,1937,1/2,1883-03-19,1883,1950-03-19,United Kingdom
+197,Paul Karrer,male,Chemistry,1937,1/2,1889-04-21,1889,1971-06-18,Russia
+609,Roger Martin du Gard,male,Literature,1937,1,1881-03-23,1881,1958-08-22,France
+502,Robert Cecil Viscount Cecil of Chelwood,male,Peace,1937,1,1864-09-14,1864,1958-11-24,United Kingdom
+44,Clinton Davisson,male,Physics,1937,1/2,1881-10-22,1881,1958-02-01,USA
+45,George Paget Thomson,male,Physics,1937,1/2,1892-05-03,1892,1975-09-10,United Kingdom
+332,Albert Szent-Györgyi,male,Physiology or Medicine,1937,1,1893-09-16,1893,1986-10-22,Hungary
+198,Richard Kuhn,male,Chemistry,1938,1,1900-12-03,1900,1967-07-31,Austria
+610,Pearl Buck,female,Literature,1938,1,1892-06-26,1892,1973-03-06,USA
+503,Nansen International Office for Refugees,org,Peace,1938,1,,,,
+46,Enrico Fermi,male,Physics,1938,1,1901-09-29,1901,1954-11-28,Italy
+333,Corneille Heymans,male,Physiology or Medicine,1938,1,1892-03-28,1892,1968-07-18,Belgium
+199,Adolf Butenandt,male,Chemistry,1939,1/2,1903-03-24,1903,1995-01-18,Germany
+200,Leopold Ruzicka,male,Chemistry,1939,1/2,1887-09-13,1887,1976-09-26,Croatia
+613,Frans Eemil Sillanpää,male,Literature,1939,1,1888-09-16,1888,1964-06-03,Finland
+47,Ernest Lawrence,male,Physics,1939,1,1901-08-08,1901,1958-08-27,USA
+334,Gerhard Domagk,male,Physiology or Medicine,1939,1,1895-10-30,1895,1964-04-24,Poland
+201,George de Hevesy,male,Chemistry,1943,1,1885-08-01,1885,1966-07-05,Hungary
+48,Otto Stern,male,Physics,1943,1,1888-02-17,1888,1969-08-17,Poland
+336,Edward A. Doisy,male,Physiology or Medicine,1943,1/2,1893-11-13,1893,1986-10-23,USA
+335,Henrik Dam,male,Physiology or Medicine,1943,1/2,1895-02-21,1895,1976-04-17,Denmark
+202,Otto Hahn,male,Chemistry,1944,1,1879-03-08,1879,1968-07-28,Germany
+614,Johannes V. Jensen,male,Literature,1944,1,1873-01-20,1873,1950-11-25,Denmark
+482,International Committee of the Red Cross,org,Peace,1944,1,,,,
+49,Isidor Isaac Rabi,male,Physics,1944,1,1898-07-29,1898,1988-01-11,Poland
+338,Herbert S. Gasser,male,Physiology or Medicine,1944,1/2,1888-07-05,1888,1963-05-11,USA
+337,Joseph Erlanger,male,Physiology or Medicine,1944,1/2,1874-01-05,1874,1965-12-05,USA
+203,Artturi Virtanen,male,Chemistry,1945,1,1895-01-15,1895,1973-11-11,Finland
+615,Gabriela Mistral,female,Literature,1945,1,1889-04-07,1889,1957-01-10,Chile
+505,Cordell Hull,male,Peace,1945,1,1871-10-02,1871,1955-07-23,USA
+50,Wolfgang Pauli,male,Physics,1945,1,1900-04-25,1900,1958-12-15,Austria
+340,Ernst B. Chain,male,Physiology or Medicine,1945,1/3,1906-06-19,1906,1979-08-12,Germany
+339,Sir Alexander Fleming,male,Physiology or Medicine,1945,1/3,1881-08-06,1881,1955-03-11,United Kingdom
+341,Sir Howard Florey,male,Physiology or Medicine,1945,1/3,1898-09-24,1898,1968-02-21,Australia
+204,James B. Sumner,male,Chemistry,1946,1/2,1887-11-19,1887,1955-08-12,USA
+205,John H. Northrop,male,Chemistry,1946,1/4,1891-07-05,1891,1987-05-27,USA
+206,Wendell M. Stanley,male,Chemistry,1946,1/4,1904-08-16,1904,1971-06-15,USA
+617,Hermann Hesse,male,Literature,1946,1,1877-07-02,1877,1962-08-09,Germany
+506,Emily Greene Balch,female,Peace,1946,1/2,1867-01-08,1867,1961-01-09,USA
+507,John R. Mott,male,Peace,1946,1/2,1865-05-25,1865,1955-01-31,USA
+51,Percy W. Bridgman,male,Physics,1946,1,1882-04-21,1882,1961-08-20,USA
+342,Hermann J. Muller,male,Physiology or Medicine,1946,1,1890-12-21,1890,1967-04-05,USA
+207,Sir Robert Robinson,male,Chemistry,1947,1,1886-09-13,1886,1975-02-08,United Kingdom
+618,André Gide,male,Literature,1947,1,1869-11-22,1869,1951-02-19,France
+509,American Friends Service Committee,org,Peace,1947,1/2,,,,
+508,Friends Service Council,org,Peace,1947,1/2,,,,
+52,Edward V. Appleton,male,Physics,1947,1,1892-09-06,1892,1965-04-21,United Kingdom
+345,Bernardo Houssay,male,Physiology or Medicine,1947,1/2,1887-04-10,1887,1971-09-21,Argentina
+343,Carl Cori,male,Physiology or Medicine,1947,1/4,1896-12-05,1896,1984-10-20,Czech Republic
+344,Gerty Cori,female,Physiology or Medicine,1947,1/4,1896-08-15,1896,1957-10-26,Czech Republic
+208,Arne Tiselius,male,Chemistry,1948,1,1902-08-10,1902,1971-10-29,Sweden
+619,T.S. Eliot,male,Literature,1948,1,1888-09-26,1888,1965-01-04,USA
+53,Patrick M.S. Blackett,male,Physics,1948,1,1897-11-18,1897,1974-07-13,United Kingdom
+346,Paul Müller,male,Physiology or Medicine,1948,1,1899-01-12,1899,1965-10-12,Switzerland
+209,William F. Giauque,male,Chemistry,1949,1,1895-05-12,1895,1982-03-28,Canada
+620,William Faulkner,male,Literature,1949,1,1897-09-25,1897,1962-07-06,USA
+510,Lord Boyd Orr,male,Peace,1949,1,1880-09-23,1880,1971-06-25,United Kingdom
+54,Hideki Yukawa,male,Physics,1949,1,1907-01-23,1907,1981-09-08,Japan
+348,Egas Moniz,male,Physiology or Medicine,1949,1/2,1874-11-29,1874,1955-12-13,Portugal
+347,Walter Hess,male,Physiology or Medicine,1949,1/2,1881-03-17,1881,1973-08-12,Switzerland
+211,Kurt Alder,male,Chemistry,1950,1/2,1902-07-10,1902,1958-06-20,Poland
+210,Otto Diels,male,Chemistry,1950,1/2,1876-01-23,1876,1954-03-07,Germany
+621,Bertrand Russell,male,Literature,1950,1,1872-05-18,1872,1970-02-02,United Kingdom
+511,Ralph Bunche,male,Peace,1950,1,1904-08-07,1904,1971-12-09,USA
+55,Cecil Powell,male,Physics,1950,1,1903-12-05,1903,1969-08-09,United Kingdom
+349,Edward C. Kendall,male,Physiology or Medicine,1950,1/3,1886-03-08,1886,1972-05-04,USA
+351,Philip S. Hench,male,Physiology or Medicine,1950,1/3,1896-02-28,1896,1965-03-30,USA
+350,Tadeus Reichstein,male,Physiology or Medicine,1950,1/3,1897-07-20,1897,1996-08-01,Poland
+212,Edwin M. McMillan,male,Chemistry,1951,1/2,1907-09-18,1907,1991-09-07,USA
+213,Glenn T. Seaborg,male,Chemistry,1951,1/2,1912-04-19,1912,1999-02-25,USA
+622,Pär Lagerkvist,male,Literature,1951,1,1891-05-23,1891,1974-07-11,Sweden
+512,Léon Jouhaux,male,Peace,1951,1,1879-07-01,1879,1954-04-28,France
+57,Ernest T.S. Walton,male,Physics,1951,1/2,1903-10-06,1903,1995-06-25,Ireland
+56,John Cockcroft,male,Physics,1951,1/2,1897-05-27,1897,1967-09-18,United Kingdom
+352,Max Theiler,male,Physiology or Medicine,1951,1,1899-01-30,1899,1972-08-11,South Africa
+214,Archer J.P. Martin,male,Chemistry,1952,1/2,1910-03-01,1910,2002-07-28,United Kingdom
+215,Richard L.M. Synge,male,Chemistry,1952,1/2,1914-10-28,1914,1994-08-18,United Kingdom
+623,François Mauriac,male,Literature,1952,1,1885-10-11,1885,1970-09-01,France
+513,Albert Schweitzer,male,Peace,1952,1,1875-01-14,1875,1965-09-04,France
+59,E. M. Purcell,male,Physics,1952,1/2,1912-08-30,1912,1997-03-07,USA
+58,Felix Bloch,male,Physics,1952,1/2,1905-10-23,1905,1983-09-10,Switzerland
+353,Selman A. Waksman,male,Physiology or Medicine,1952,1,1888-07-22,1888,1973-08-16,Ukraine
+216,Hermann Staudinger,male,Chemistry,1953,1,1881-03-23,1881,1965-09-08,Germany
+624,Winston Churchill,male,Literature,1953,1,1874-11-30,1874,1965-01-24,United Kingdom
+514,George C. Marshall,male,Peace,1953,1,1880-12-31,1880,1959-10-16,USA
+60,Frits Zernike,male,Physics,1953,1,1888-07-16,1888,1966-03-10,Netherlands
+355,Fritz Lipmann,male,Physiology or Medicine,1953,1/2,1899-06-12,1899,1986-07-24,Russia
+354,Hans Krebs,male,Physiology or Medicine,1953,1/2,1900-08-25,1900,1981-11-22,Germany
+217,Linus Pauling,male,Chemistry,1954,1,1901-02-28,1901,1994-08-19,USA
+625,Ernest Hemingway,male,Literature,1954,1,1899-07-21,1899,1961-07-02,USA
+515,Office of the United Nations High Commissioner for Refugees,org,Peace,1954,1,,,,
+61,Max Born,male,Physics,1954,1/2,1882-12-11,1882,1970-01-05,Poland
+62,Walther Bothe,male,Physics,1954,1/2,1891-01-08,1891,1957-02-08,Germany
+358,Frederick C. Robbins,male,Physiology or Medicine,1954,1/3,1916-08-25,1916,2003-08-04,USA
+356,John F. Enders,male,Physiology or Medicine,1954,1/3,1897-02-10,1897,1985-09-08,USA
+357,Thomas H. Weller,male,Physiology or Medicine,1954,1/3,1915-06-15,1915,2008-08-23,USA
+218,Vincent du Vigneaud,male,Chemistry,1955,1,1901-05-18,1901,1978-12-11,USA
+626,Halldór Laxness,male,Literature,1955,1,1902-04-23,1902,1998-02-08,Iceland
+64,Polykarp Kusch,male,Physics,1955,1/2,1911-01-26,1911,1993-03-20,Germany
+63,Willis E. Lamb,male,Physics,1955,1/2,1913-07-12,1913,2008-05-15,USA
+359,Hugo Theorell,male,Physiology or Medicine,1955,1,1903-07-06,1903,1982-08-15,Sweden
+220,Nikolay Semenov,male,Chemistry,1956,1/2,1896-04-03,1896,1986-09-25,Russia
+219,Sir Cyril Hinshelwood,male,Chemistry,1956,1/2,1897-05-19,1897,1967-10-09,United Kingdom
+627,Juan Ramón Jiménez,male,Literature,1956,1,1881-12-24,1881,1958-05-29,Spain
+66,John Bardeen,male,Physics,1956,1/3,1908-05-23,1908,1991-01-30,USA
+67,Walter H. Brattain,male,Physics,1956,1/3,1902-02-10,1902,1987-10-13,China
+65,William B. Shockley,male,Physics,1956,1/3,1910-02-13,1910,1989-08-12,United Kingdom
+360,André F. Cournand,male,Physiology or Medicine,1956,1/3,1895-09-24,1895,1988-02-19,France
+362,Dickinson W. Richards,male,Physiology or Medicine,1956,1/3,1895-10-30,1895,1973-02-23,USA
+361,Werner Forssmann,male,Physiology or Medicine,1956,1/3,1904-08-29,1904,1979-06-01,Germany
+221,Lord Todd,male,Chemistry,1957,1,1907-10-02,1907,1997-01-10,United Kingdom
+628,Albert Camus,male,Literature,1957,1,1913-11-07,1913,1960-01-04,Algeria
+516,Lester Bowles Pearson,male,Peace,1957,1,1897-04-23,1897,1972-12-27,Canada
+68,Chen Ning Yang,male,Physics,1957,1/2,1922-09-22,1922,2025-10-18,China
+69,Tsung-Dao Lee,male,Physics,1957,1/2,1926-11-24,1926,2024-08-04,China
+363,Daniel Bovet,male,Physiology or Medicine,1957,1,1907-03-23,1907,1992-04-08,Switzerland
+222,Frederick Sanger,male,Chemistry,1958,1,1918-08-13,1918,2013-11-19,United Kingdom
+629,Boris Pasternak,male,Literature,1958,1,1890-02-10,1890,1960-05-30,Russia
+517,Georges Pire,male,Peace,1958,1,1910-02-10,1910,1969-01-30,Belgium
+71,Igor Y. Tamm,male,Physics,1958,1/3,1895-07-08,1895,1971-04-12,Russia
+721,Il´ja M. Frank,male,Physics,1958,1/3,1908-10-23,1908,1990-06-22,Russia
+70,Pavel A. Cherenkov,male,Physics,1958,1/3,1904-07-28,1904,1990-01-06,Russia
+365,Edward Tatum,male,Physiology or Medicine,1958,1/4,1909-12-14,1909,1975-11-05,USA
+364,George Beadle,male,Physiology or Medicine,1958,1/4,1903-10-22,1903,1989-06-09,USA
+366,Joshua Lederberg,male,Physiology or Medicine,1958,1/2,1925-05-23,1925,2008-02-02,USA
+223,Jaroslav Heyrovsky,male,Chemistry,1959,1,1890-12-20,1890,1967-03-27,Czech Republic
+630,Salvatore Quasimodo,male,Literature,1959,1,1901-08-20,1901,1968-06-14,Italy
+518,Philip Noel-Baker,male,Peace,1959,1,1889-11-01,1889,1982-10-08,United Kingdom
+72,Emilio Segrè,male,Physics,1959,1/2,1905-02-01,1905,1989-04-22,Italy
+73,Owen Chamberlain,male,Physics,1959,1/2,1920-07-10,1920,2006-02-28,USA
+368,Arthur Kornberg,male,Physiology or Medicine,1959,1/2,1918-03-03,1918,2007-10-26,USA
+367,Severo Ochoa,male,Physiology or Medicine,1959,1/2,1905-09-24,1905,1993-11-01,Spain
+224,Willard F. Libby,male,Chemistry,1960,1,1908-12-17,1908,1980-09-08,USA
+631,Saint-John Perse,male,Literature,1960,1,1887-05-31,1887,1975-09-20,France
+519,Albert Lutuli,male,Peace,1960,1,,1898,1967-07-21,Zimbabwe
+74,Donald A. Glaser,male,Physics,1960,1,1926-09-21,1926,2013-02-28,USA
+370,Peter Medawar,male,Physiology or Medicine,1960,1/2,1915-02-28,1915,1987-10-02,Brazil
+369,Sir Frank Macfarlane Burnet,male,Physiology or Medicine,1960,1/2,1899-09-03,1899,1985-08-31,Australia
+225,Melvin Calvin,male,Chemistry,1961,1,1911-04-08,1911,1997-01-08,USA
+633,Ivo Andrić,male,Literature,1961,1,1892-10-10,1892,1975-03-13,Bosnia and Herzegovina
+520,Dag Hammarskjöld,male,Peace,1961,1,1905-07-29,1905,1961-09-18,Sweden
+75,Robert Hofstadter,male,Physics,1961,1/2,1915-02-05,1915,1990-11-17,USA
+76,Rudolf Mössbauer,male,Physics,1961,1/2,1929-01-31,1929,2011-09-14,Germany
+371,Georg von Békésy,male,Physiology or Medicine,1961,1,1899-06-03,1899,1972-06-13,Hungary
+227,John C. Kendrew,male,Chemistry,1962,1/2,1917-03-24,1917,1997-08-23,United Kingdom
+226,Max F. Perutz,male,Chemistry,1962,1/2,1914-05-19,1914,2002-02-06,Austria
+634,John Steinbeck,male,Literature,1962,1,1902-02-27,1902,1968-12-20,USA
+217,Linus Pauling,male,Peace,1962,1,1901-02-28,1901,1994-08-19,USA
+77,Lev Landau,male,Physics,1962,1,1908-01-22,1908,1968-04-01,Azerbaijan
+372,Francis Crick,male,Physiology or Medicine,1962,1/3,1916-06-08,1916,2004-07-28,United Kingdom
+373,James Watson,male,Physiology or Medicine,1962,1/3,1928-04-06,1928,2025-11-06,USA
+374,Maurice Wilkins,male,Physiology or Medicine,1962,1/3,1916-12-15,1916,2004-10-05,New Zealand
+229,Giulio Natta,male,Chemistry,1963,1/2,1903-02-26,1903,1979-05-02,Italy
+228,Karl Ziegler,male,Chemistry,1963,1/2,1898-11-26,1898,1973-08-12,Germany
+635,Giorgos Seferis,male,Literature,1963,1,1900-03-13,1900,1971-09-20,Turkey
+482,International Committee of the Red Cross,org,Peace,1963,1/2,,,,
+523,League of Red Cross Societies,org,Peace,1963,1/2,,,,
+78,Eugene Wigner,male,Physics,1963,1/2,1902-11-17,1902,1995-01-01,Hungary
+80,J. Hans D. Jensen,male,Physics,1963,1/4,1907-06-25,1907,1973-02-11,Germany
+79,Maria Goeppert Mayer,female,Physics,1963,1/4,1906-06-28,1906,1972-02-20,Poland
+376,Alan Hodgkin,male,Physiology or Medicine,1963,1/3,1914-02-05,1914,1998-12-20,United Kingdom
+377,Andrew Huxley,male,Physiology or Medicine,1963,1/3,1917-11-22,1917,2012-05-30,United Kingdom
+375,Sir John Eccles,male,Physiology or Medicine,1963,1/3,1903-01-27,1903,1997-05-02,Australia
+230,Dorothy Crowfoot Hodgkin,female,Chemistry,1964,1,1910-05-12,1910,1994-07-29,Egypt
+637,Jean-Paul Sartre,male,Literature,1964,1,1905-06-21,1905,1980-04-15,France
+524,Martin Luther King Jr.,male,Peace,1964,1,1929-01-15,1929,1968-04-04,USA
+83,Aleksandr M. Prokhorov,male,Physics,1964,1/4,1916-07-11,1916,2002-01-08,Australia
+81,Charles H. Townes,male,Physics,1964,1/2,1915-07-28,1915,2015-01-27,USA
+82,Nicolay G. Basov,male,Physics,1964,1/4,1922-12-14,1922,2001-07-01,Russia
+379,Feodor Lynen,male,Physiology or Medicine,1964,1/2,1911-04-06,1911,1979-08-06,Germany
+378,Konrad Bloch,male,Physiology or Medicine,1964,1/2,1912-01-21,1912,2000-10-15,Poland
+231,Robert B. Woodward,male,Chemistry,1965,1,1917-04-10,1917,1979-07-08,USA
+638,Mikhail Sholokhov,male,Literature,1965,1,1905-05-24,1905,1984-02-21,Russia
+525,United Nations Children's Fund,org,Peace,1965,1,,,,
+85,Julian Schwinger,male,Physics,1965,1/3,1918-02-12,1918,1994-07-16,USA
+86,Richard P. Feynman,male,Physics,1965,1/3,1918-05-11,1918,1988-02-15,USA
+84,Sin-Itiro Tomonaga,male,Physics,1965,1/3,1906-03-31,1906,1979-07-08,Japan
+381,André Lwoff,male,Physiology or Medicine,1965,1/3,1902-05-08,1902,1994-09-30,France
+380,François Jacob,male,Physiology or Medicine,1965,1/3,1920-06-17,1920,2013-04-19,France
+382,Jacques Monod,male,Physiology or Medicine,1965,1/3,1910-02-09,1910,1976-05-31,France
+232,Robert S. Mulliken,male,Chemistry,1966,1,1896-06-07,1896,1986-10-31,USA
+640,Nelly Sachs,female,Literature,1966,1/2,1891-12-10,1891,1970-05-12,Germany
+639,Shmuel Agnon,male,Literature,1966,1/2,1888-07-17,1888,1970-02-17,Ukraine
+87,Alfred Kastler,male,Physics,1966,1,1902-05-03,1902,1984-01-07,France
+384,Charles B. Huggins,male,Physiology or Medicine,1966,1/2,1901-09-22,1901,1997-01-12,Canada
+383,Peyton Rous,male,Physiology or Medicine,1966,1/2,1879-10-05,1879,1970-02-16,USA
+235,George Porter,male,Chemistry,1967,1/4,1920-12-06,1920,2002-08-31,United Kingdom
+233,Manfred Eigen,male,Chemistry,1967,1/2,1927-05-09,1927,2019-02-06,Germany
+234,Ronald G.W. Norrish,male,Chemistry,1967,1/4,1897-11-09,1897,1978-06-07,United Kingdom
+641,Miguel Angel Asturias,male,Literature,1967,1,1899-10-19,1899,1974-06-09,Guatemala
+88,Hans Bethe,male,Physics,1967,1,1906-07-02,1906,2005-03-06,France
+387,George Wald,male,Physiology or Medicine,1967,1/3,1906-11-18,1906,1997-04-12,USA
+386,Keffer Hartline,male,Physiology or Medicine,1967,1/3,1903-12-22,1903,1983-03-17,USA
+385,Ragnar Granit,male,Physiology or Medicine,1967,1/3,1900-10-30,1900,1991-03-12,Finland
+236,Lars Onsager,male,Chemistry,1968,1,1903-11-27,1903,1976-10-05,Norway
+642,Yasunari Kawabata,male,Literature,1968,1,1899-06-11,1899,1972-04-16,Japan
+526,René Cassin,male,Peace,1968,1,1887-10-05,1887,1976-02-20,France
+89,Luis Alvarez,male,Physics,1968,1,1911-06-13,1911,1988-09-01,USA
+389,H. Gobind Khorana,male,Physiology or Medicine,1968,1/3,1922-01-09,1922,2011-11-09,India
+390,Marshall W. Nirenberg,male,Physiology or Medicine,1968,1/3,1927-04-10,1927,2010-01-15,USA
+388,Robert W. Holley,male,Physiology or Medicine,1968,1/3,1922-01-28,1922,1993-02-11,USA
+237,Derek Barton,male,Chemistry,1969,1/2,1918-09-08,1918,1998-03-16,United Kingdom
+238,Odd Hassel,male,Chemistry,1969,1/2,1897-05-17,1897,1981-05-11,Norway
+678,Jan Tinbergen,male,Economic Sciences,1969,1/2,1903-04-12,1903,1994-06-09,Netherlands
+677,Ragnar Frisch,male,Economic Sciences,1969,1/2,1895-03-03,1895,1973-01-31,Norway
+643,Samuel Beckett,male,Literature,1969,1,1906-04-13,1906,1989-12-22,Ireland
+527,International Labour Organization,org,Peace,1969,1,,,,
+90,Murray Gell-Mann,male,Physics,1969,1,1929-09-15,1929,2019-05-24,USA
+392,Alfred D. Hershey,male,Physiology or Medicine,1969,1/3,1908-12-04,1908,1997-05-22,USA
+391,Max Delbrück,male,Physiology or Medicine,1969,1/3,1906-09-04,1906,1981-03-09,Germany
+393,Salvador E. Luria,male,Physiology or Medicine,1969,1/3,1912-08-13,1912,1991-02-06,Italy
+239,Luis Leloir,male,Chemistry,1970,1,1906-09-06,1906,1987-12-02,France
+679,Paul A. Samuelson,male,Economic Sciences,1970,1,1915-05-15,1915,2009-12-13,USA
+644,Aleksandr Solzhenitsyn,male,Literature,1970,1,1918-12-11,1918,2008-08-03,Russia
+528,Norman Borlaug,male,Peace,1970,1,1914-03-25,1914,2009-09-12,USA
+91,Hannes Alfvén,male,Physics,1970,1/2,1908-05-30,1908,1995-04-02,Sweden
+92,Louis Néel,male,Physics,1970,1/2,1904-11-22,1904,2000-11-17,France
+396,Julius Axelrod,male,Physiology or Medicine,1970,1/3,1912-05-30,1912,2004-12-29,USA
+394,Sir Bernard Katz,male,Physiology or Medicine,1970,1/3,1911-03-26,1911,2003-04-20,Germany
+395,Ulf von Euler,male,Physiology or Medicine,1970,1/3,1905-02-07,1905,1983-03-09,Sweden
+240,Gerhard Herzberg,male,Chemistry,1971,1,1904-12-25,1904,1999-03-03,Germany
+680,Simon Kuznets,male,Economic Sciences,1971,1,1901-04-30,1901,1985-07-08,Belarus
+645,Pablo Neruda,male,Literature,1971,1,1904-07-12,1904,1973-09-23,Chile
+529,Willy Brandt,male,Peace,1971,1,1913-12-18,1913,1992-10-08,Germany
+93,Dennis Gabor,male,Physics,1971,1,1900-06-05,1900,1979-02-08,Hungary
+397,Earl W. Sutherland Jr.,male,Physiology or Medicine,1971,1,1915-11-19,1915,1974-03-09,USA
+241,Christian Anfinsen,male,Chemistry,1972,1/2,1916-03-26,1916,1995-05-14,USA
+242,Stanford Moore,male,Chemistry,1972,1/4,1913-09-04,1913,1982-08-23,USA
+243,William H. Stein,male,Chemistry,1972,1/4,1911-06-25,1911,1980-02-02,USA
+681,John R. Hicks,male,Economic Sciences,1972,1/2,1904-04-08,1904,1989-05-20,United Kingdom
+682,Kenneth J. Arrow,male,Economic Sciences,1972,1/2,1921-08-23,1921,2017-02-21,USA
+647,Heinrich Böll,male,Literature,1972,1,1917-12-21,1917,1985-07-16,Germany
+66,John Bardeen,male,Physics,1972,1/3,1908-05-23,1908,1991-01-30,USA
+95,Leon N. Cooper,male,Physics,1972,1/3,1930-02-28,1930,2024-10-23,USA
+96,Robert Schrieffer,male,Physics,1972,1/3,1931-05-31,1931,2019-07-27,USA
+398,Gerald M. Edelman,male,Physiology or Medicine,1972,1/2,1929-07-01,1929,2014-05-17,USA
+399,Rodney R. Porter,male,Physiology or Medicine,1972,1/2,1917-10-08,1917,1985-09-06,United Kingdom
+244,Ernst Otto Fischer,male,Chemistry,1973,1/2,1918-11-10,1918,2007-07-23,Germany
+245,Geoffrey Wilkinson,male,Chemistry,1973,1/2,1921-07-14,1921,1996-09-26,United Kingdom
+683,Wassily Leontief,male,Economic Sciences,1973,1,1906-08-05,1906,1999-02-05,Russia
+648,Patrick White,male,Literature,1973,1,1912-05-28,1912,1990-09-30,United Kingdom
+530,Henry Kissinger,male,Peace,1973,1/2,1923-05-27,1923,2023-11-29,Germany
+531,Le Duc Tho,male,Peace,1973,1/2,1911-10-14,1911,1990-10-13,Vietnam
+99,Brian D. Josephson,male,Physics,1973,1/2,1940-01-04,1940,,United Kingdom
+98,Ivar Giaever,male,Physics,1973,1/4,1929-04-05,1929,2025-06-20,Norway
+97,Leo Esaki,male,Physics,1973,1/4,1925-03-12,1925,,Japan
+400,Karl von Frisch,male,Physiology or Medicine,1973,1/3,1886-11-20,1886,1982-06-12,Austria
+401,Konrad Lorenz,male,Physiology or Medicine,1973,1/3,1903-11-07,1903,1989-02-27,Austria
+402,Nikolaas Tinbergen,male,Physiology or Medicine,1973,1/3,1907-04-15,1907,1988-12-21,Netherlands
+246,Paul J. Flory,male,Chemistry,1974,1,1910-06-19,1910,1985-09-08,USA
+685,Friedrich von Hayek,male,Economic Sciences,1974,1/2,1899-05-08,1899,1992-03-23,Austria
+684,Gunnar Myrdal,male,Economic Sciences,1974,1/2,1898-12-06,1898,1987-05-17,Sweden
+649,Eyvind Johnson,male,Literature,1974,1/2,1900-07-29,1900,1976-08-25,Sweden
+650,Harry Martinson,male,Literature,1974,1/2,1904-05-06,1904,1978-02-11,Sweden
+533,Eisaku Satō,male,Peace,1974,1/2,1901-03-27,1901,1975-06-03,Japan
+532,Seán MacBride,male,Peace,1974,1/2,1904-01-26,1904,1988-01-15,France
+101,Antony Hewish,male,Physics,1974,1/2,1924-05-11,1924,2021-09-13,United Kingdom
+100,Martin Ryle,male,Physics,1974,1/2,1918-09-27,1918,1984-10-14,United Kingdom
+403,Albert Claude,male,Physiology or Medicine,1974,1/3,1898-08-24,1898,1983-05-22,Belgium
+404,Christian de Duve,male,Physiology or Medicine,1974,1/3,1917-10-02,1917,2013-05-04,United Kingdom
+405,George E. Palade,male,Physiology or Medicine,1974,1/3,1912-11-19,1912,2008-10-07,Romania
+247,John Cornforth,male,Chemistry,1975,1/2,1917-09-07,1917,2013-12-08,Australia
+248,Vladimir Prelog,male,Chemistry,1975,1/2,1906-07-23,1906,1998-01-07,Bosnia and Herzegovina
+686,Leonid Vitaliyevich Kantorovich,male,Economic Sciences,1975,1/2,1912-01-19,1912,1986-04-07,Russia
+687,Tjalling C. Koopmans,male,Economic Sciences,1975,1/2,1910-08-28,1910,1985-02-26,Netherlands
+651,Eugenio Montale,male,Literature,1975,1,1896-10-12,1896,1981-09-12,Italy
+534,Andrei Sakharov,male,Peace,1975,1,1921-05-21,1921,1989-12-14,Russia
+102,Aage N. Bohr,male,Physics,1975,1/3,1922-06-19,1922,2009-09-08,Denmark
+103,Ben R. Mottelson,male,Physics,1975,1/3,1926-07-09,1926,2022-05-13,USA
+104,James Rainwater,male,Physics,1975,1/3,1917-12-09,1917,1986-05-31,USA
+406,David Baltimore,male,Physiology or Medicine,1975,1/3,1938-03-07,1938,2025-09-06,USA
+408,Howard M. Temin,male,Physiology or Medicine,1975,1/3,1934-12-10,1934,1994-02-09,USA
+407,Renato Dulbecco,male,Physiology or Medicine,1975,1/3,1914-02-22,1914,2012-02-19,Italy
+249,William Lipscomb,male,Chemistry,1976,1,1919-12-09,1919,2011-04-14,USA
+688,Milton Friedman,male,Economic Sciences,1976,1,1912-07-31,1912,2006-11-16,USA
+652,Saul Bellow,male,Literature,1976,1,1915-06-10,1915,2005-04-05,Canada
+535,Betty Williams,female,Peace,1976,1/2,1943-05-22,1943,2020-03-17,United Kingdom
+536,Mairead Corrigan,female,Peace,1976,1/2,1944-01-27,1944,,United Kingdom
+105,Burton Richter,male,Physics,1976,1/2,1931-03-22,1931,2018-07-18,USA
+106,Samuel C.C. Ting,male,Physics,1976,1/2,1936-01-27,1936,,USA
+409,Baruch S. Blumberg,male,Physiology or Medicine,1976,1/2,1925-07-28,1925,2011-04-05,USA
+410,D. Carleton Gajdusek,male,Physiology or Medicine,1976,1/2,1923-09-09,1923,2008-12-12,USA
+250,Ilya Prigogine,male,Chemistry,1977,1,1917-01-25,1917,2003-05-28,Russia
+689,Bertil Ohlin,male,Economic Sciences,1977,1/2,1899-04-23,1899,1979-08-03,Sweden
+690,James E. Meade,male,Economic Sciences,1977,1/2,1907-06-23,1907,1995-12-22,United Kingdom
+653,Vicente Aleixandre,male,Literature,1977,1,1898-04-26,1898,1984-12-14,Spain
+537,Amnesty International,org,Peace,1977,1,,,,
+109,John H. Van Vleck,male,Physics,1977,1/3,1899-03-13,1899,1980-10-27,USA
+107,Philip W. Anderson,male,Physics,1977,1/3,1923-12-13,1923,2020-03-29,USA
+108,Sir Nevill F. Mott,male,Physics,1977,1/3,1905-09-30,1905,1996-08-08,United Kingdom
+412,Andrew V. Schally,male,Physiology or Medicine,1977,1/4,1926-11-30,1926,2024-10-17,Lithuania
+411,Roger Guillemin,male,Physiology or Medicine,1977,1/4,1924-01-11,1924,2024-02-21,France
+413,Rosalyn Yalow,female,Physiology or Medicine,1977,1/2,1921-07-19,1921,2011-05-30,USA
+251,Peter Mitchell,male,Chemistry,1978,1,1920-09-29,1920,1992-04-10,United Kingdom
+691,Herbert Simon,male,Economic Sciences,1978,1,1916-06-15,1916,2001-02-09,USA
+654,Isaac Bashevis Singer,male,Literature,1978,1,1904-07-14,1904,1991-07-24,Poland
+538,Anwar al-Sadat,male,Peace,1978,1/2,1918-12-25,1918,1981-10-06,Egypt
+539,Menachem Begin,male,Peace,1978,1/2,1913-08-16,1913,1992-03-09,Belarus
+111,Arno Penzias,male,Physics,1978,1/4,1933-04-26,1933,2024-01-22,Germany
+110,Pyotr Kapitsa,male,Physics,1978,1/2,1894-07-09,1894,1984-04-08,Russia
+112,Robert Woodrow Wilson,male,Physics,1978,1/4,1936-01-10,1936,,USA
+415,Daniel Nathans,male,Physiology or Medicine,1978,1/3,1928-10-30,1928,1999-11-16,USA
+416,Hamilton O. Smith,male,Physiology or Medicine,1978,1/3,1931-08-23,1931,2025-10-25,USA
+414,Werner Arber,male,Physiology or Medicine,1978,1/3,1929-06-03,1929,,Switzerland
+253,Georg Wittig,male,Chemistry,1979,1/2,1897-06-16,1897,1987-08-26,Germany
+252,Herbert C. Brown,male,Chemistry,1979,1/2,1912-05-22,1912,2004-12-19,United Kingdom
+693,Sir Arthur Lewis,male,Economic Sciences,1979,1/2,1915-01-23,1915,1991-06-15,Saint Lucia
+692,Theodore W. Schultz,male,Economic Sciences,1979,1/2,1902-04-30,1902,1998-02-26,USA
+655,Odysseus Elytis,male,Literature,1979,1,1911-11-02,1911,1996-03-18,Greece
+540,Mother Teresa,female,Peace,1979,1,1910-08-26,1910,1997-09-05,North Macedonia
+114,Abdus Salam,male,Physics,1979,1/3,1926-01-29,1926,1996-11-21,Pakistan
+113,Sheldon Glashow,male,Physics,1979,1/3,1932-12-05,1932,,USA
+115,Steven Weinberg,male,Physics,1979,1/3,1933-05-03,1933,2021-07-23,USA
+417,Allan M. Cormack,male,Physiology or Medicine,1979,1/2,1924-02-23,1924,1998-05-07,South Africa
+418,Godfrey N. Hounsfield,male,Physiology or Medicine,1979,1/2,1919-08-28,1919,2004-08-12,United Kingdom
+222,Frederick Sanger,male,Chemistry,1980,1/4,1918-08-13,1918,2013-11-19,United Kingdom
+254,Paul Berg,male,Chemistry,1980,1/2,1926-06-30,1926,2023-02-15,USA
+255,Walter Gilbert,male,Chemistry,1980,1/4,1932-03-21,1932,,USA
+694,Lawrence R. Klein,male,Economic Sciences,1980,1,1920-09-14,1920,2013-10-20,USA
+657,Czesław Miłosz,male,Literature,1980,1,1911-06-30,1911,2004-08-14,Lithuania
+541,Adolfo Pérez Esquivel,male,Peace,1980,1,1931-11-26,1931,,Argentina
+116,James Cronin,male,Physics,1980,1/2,1931-09-29,1931,2016-08-25,USA
+117,Val Fitch,male,Physics,1980,1/2,1923-03-10,1923,2015-02-05,USA
+419,Baruj Benacerraf,male,Physiology or Medicine,1980,1/3,1920-10-29,1920,2011-08-02,Venezuela
+421,George D. Snell,male,Physiology or Medicine,1980,1/3,1903-12-19,1903,1996-06-06,USA
+420,Jean Dausset,male,Physiology or Medicine,1980,1/3,1916-10-19,1916,2009-06-06,France
+257,Kenichi Fukui,male,Chemistry,1981,1/2,1918-10-04,1918,1998-01-09,Japan
+258,Roald Hoffmann,male,Chemistry,1981,1/2,1937-07-18,1937,,Ukraine
+695,James Tobin,male,Economic Sciences,1981,1,1918-03-05,1918,2002-03-11,USA
+658,Elias Canetti,male,Literature,1981,1,1905-07-25,1905,1994-08-14,Bulgaria
+515,Office of the United Nations High Commissioner for Refugees,org,Peace,1981,1,,,,
+119,Arthur L. Schawlow,male,Physics,1981,1/4,1921-05-05,1921,1999-04-28,USA
+120,Kai M. Siegbahn,male,Physics,1981,1/2,1918-04-20,1918,2007-07-20,Sweden
+118,Nicolaas Bloembergen,male,Physics,1981,1/4,1920-03-11,1920,2017-09-05,Netherlands
+423,David H. Hubel,male,Physiology or Medicine,1981,1/4,1926-02-27,1926,2013-09-22,Canada
+422,Roger W. Sperry,male,Physiology or Medicine,1981,1/2,1913-08-20,1913,1994-04-17,USA
+424,Torsten N. Wiesel,male,Physiology or Medicine,1981,1/4,1924-06-03,1924,,Sweden
+259,Aaron Klug,male,Chemistry,1982,1,1926-08-11,1926,2018-11-20,Lithuania
+696,George J. Stigler,male,Economic Sciences,1982,1,1911-01-17,1911,1991-12-01,USA
+659,Gabriel García Márquez,male,Literature,1982,1,1927-03-06,1927,2014-04-17,Colombia
+544,Alfonso García Robles,male,Peace,1982,1/2,1911-03-20,1911,1991-09-02,Mexico
+543,Alva Myrdal,female,Peace,1982,1/2,1902-01-31,1902,1986-02-01,Sweden
+121,Kenneth G. Wilson,male,Physics,1982,1,1936-06-08,1936,2013-06-15,USA
+426,Bengt I. Samuelsson,male,Physiology or Medicine,1982,1/3,1934-05-21,1934,2024-07-05,Sweden
+427,John R. Vane,male,Physiology or Medicine,1982,1/3,1927-03-29,1927,2004-11-19,United Kingdom
+425,Sune K. Bergström,male,Physiology or Medicine,1982,1/3,1916-01-10,1916,2004-08-15,Sweden
+260,Henry Taube,male,Chemistry,1983,1,1915-11-30,1915,2005-11-16,Canada
+697,Gerard Debreu,male,Economic Sciences,1983,1,1921-07-04,1921,2004-12-31,France
+660,William Golding,male,Literature,1983,1,1911-09-19,1911,1993-06-19,United Kingdom
+545,Lech Wałęsa,male,Peace,1983,1,1943-09-29,1943,,Poland
+122,Subrahmanyan Chandrasekhar,male,Physics,1983,1/2,1910-10-19,1910,1995-08-21,Pakistan
+123,William A. Fowler,male,Physics,1983,1/2,1911-08-09,1911,1995-03-14,USA
+428,Barbara McClintock,female,Physiology or Medicine,1983,1,1902-06-16,1902,1992-09-02,USA
+261,Bruce Merrifield,male,Chemistry,1984,1,1921-07-15,1921,2006-05-14,USA
+698,Richard Stone,male,Economic Sciences,1984,1,1913-08-30,1913,1991-12-06,United Kingdom
+661,Jaroslav Seifert,male,Literature,1984,1,1901-09-23,1901,1986-01-10,Czech Republic
+546,Desmond Tutu,male,Peace,1984,1,1931-10-07,1931,2021-12-26,South Africa
+124,Carlo Rubbia,male,Physics,1984,1/2,1934-03-31,1934,,Italy
+125,Simon van der Meer,male,Physics,1984,1/2,1925-11-24,1925,2011-03-04,Netherlands
+431,César Milstein,male,Physiology or Medicine,1984,1/3,1927-10-08,1927,2002-03-24,Argentina
+430,Georges J.F. Köhler,male,Physiology or Medicine,1984,1/3,1946-04-17,1946,1995-03-01,Germany
+429,Niels K. Jerne,male,Physiology or Medicine,1984,1/3,1911-12-23,1911,1994-10-07,United Kingdom
+262,Herbert A. Hauptman,male,Chemistry,1985,1/2,1917-02-14,1917,2011-10-23,USA
+263,Jerome Karle,male,Chemistry,1985,1/2,1918-06-18,1918,2013-06-06,USA
+699,Franco Modigliani,male,Economic Sciences,1985,1,1918-06-18,1918,2003-09-25,Italy
+662,Claude Simon,male,Literature,1985,1,1913-10-10,1913,2005-07-06,Madagascar
+547,International Physicians for the Prevention of Nuclear War,org,Peace,1985,1,,,,
+126,Klaus von Klitzing,male,Physics,1985,1,1943-06-28,1943,,Poland
+433,Joseph L. Goldstein,male,Physiology or Medicine,1985,1/2,1940-04-18,1940,,USA
+432,Michael S. Brown,male,Physiology or Medicine,1985,1/2,1941-04-13,1941,,USA
+264,Dudley R. Herschbach,male,Chemistry,1986,1/3,1932-06-18,1932,,USA
+266,John C. Polanyi,male,Chemistry,1986,1/3,1929-01-23,1929,,Germany
+265,Yuan T. Lee,male,Chemistry,1986,1/3,1936-11-19,1936,,Taiwan
+700,James M. Buchanan Jr.,male,Economic Sciences,1986,1,1919-10-03,1919,2013-01-09,USA
+663,Wole Soyinka,male,Literature,1986,1,1934-07-13,1934,,Nigeria
+548,Elie Wiesel,male,Peace,1986,1,1928-09-30,1928,2016-07-02,Romania
+127,Ernst Ruska,male,Physics,1986,1/2,1906-12-25,1906,1988-05-27,Germany
+128,Gerd Binnig,male,Physics,1986,1/4,1947-07-20,1947,,Germany
+129,Heinrich Rohrer,male,Physics,1986,1/4,1933-06-06,1933,2013-05-16,Switzerland
+435,Rita Levi-Montalcini,female,Physiology or Medicine,1986,1/2,1909-04-22,1909,2012-12-30,Italy
+434,Stanley Cohen,male,Physiology or Medicine,1986,1/2,1922-11-17,1922,2020-02-05,USA
+269,Charles J. Pedersen,male,Chemistry,1987,1/3,1904-10-03,1904,1989-10-26,South Korea
+267,Donald J. Cram,male,Chemistry,1987,1/3,1919-04-22,1919,2001-06-17,USA
+268,Jean-Marie Lehn,male,Chemistry,1987,1/3,1939-09-30,1939,,France
+701,Robert M. Solow,male,Economic Sciences,1987,1,1924-08-23,1924,2023-12-21,USA
+664,Joseph Brodsky,male,Literature,1987,1,1940-05-24,1940,1996-01-28,Russia
+549,Oscar Arias Sánchez,male,Peace,1987,1,1940-09-13,1940,,Costa Rica
+130,J. Georg Bednorz,male,Physics,1987,1/2,1950-05-16,1950,,Germany
+131,K. Alex Müller,male,Physics,1987,1/2,1927-04-20,1927,2023-01-09,Switzerland
+436,Susumu Tonegawa,male,Physiology or Medicine,1987,1,1939-09-05,1939,2026-07-11,Japan
+272,Hartmut Michel,male,Chemistry,1988,1/3,1948-07-18,1948,,Germany
+270,Johann Deisenhofer,male,Chemistry,1988,1/3,1943-09-30,1943,,Germany
+271,Robert Huber,male,Chemistry,1988,1/3,1937-02-20,1937,,Germany
+702,Maurice Allais,male,Economic Sciences,1988,1,1911-05-31,1911,2010-10-09,France
+665,Naguib Mahfouz,male,Literature,1988,1,1911-12-11,1911,2006-08-30,Egypt
+550,United Nations Peacekeeping Forces,org,Peace,1988,1,,,,
+134,Jack Steinberger,male,Physics,1988,1/3,1921-05-25,1921,2020-12-12,Germany
+132,Leon M. Lederman,male,Physics,1988,1/3,1922-07-15,1922,2018-10-03,USA
+133,Melvin Schwartz,male,Physics,1988,1/3,1932-11-02,1932,2006-08-28,USA
+439,George H. Hitchings,male,Physiology or Medicine,1988,1/3,1905-04-18,1905,1998-02-27,USA
+438,Gertrude B. Elion,female,Physiology or Medicine,1988,1/3,1918-01-23,1918,1999-02-21,USA
+437,Sir James W. Black,male,Physiology or Medicine,1988,1/3,1924-06-14,1924,2010-03-21,United Kingdom
+273,Sidney Altman,male,Chemistry,1989,1/2,1939-05-07,1939,2022-04-05,Canada
+274,Thomas R. Cech,male,Chemistry,1989,1/2,1947-12-08,1947,,USA
+703,Trygve Haavelmo,male,Economic Sciences,1989,1,1911-12-13,1911,1999-07-26,Norway
+666,Camilo José Cela,male,Literature,1989,1,1916-05-11,1916,2002-01-17,Spain
+551,The 14th Dalai Lama,male,Peace,1989,1,1935-07-06,1935,,China
+136,Hans G. Dehmelt,male,Physics,1989,1/4,1922-09-09,1922,2017-03-07,Germany
+135,Norman F. Ramsey,male,Physics,1989,1/2,1915-08-27,1915,2011-11-04,USA
+137,Wolfgang Paul,male,Physics,1989,1/4,1913-08-10,1913,1993-12-07,Germany
+441,Harold E. Varmus,male,Physiology or Medicine,1989,1/2,1939-12-18,1939,,USA
+440,J. Michael Bishop,male,Physiology or Medicine,1989,1/2,1936-02-22,1936,2026-03-20,USA
+275,Elias James Corey,male,Chemistry,1990,1,1928-07-12,1928,,USA
+704,Harry M. Markowitz,male,Economic Sciences,1990,1/3,1927-08-24,1927,2023-06-22,USA
+705,Merton H. Miller,male,Economic Sciences,1990,1/3,1923-05-16,1923,2000-06-03,USA
+706,William F. Sharpe,male,Economic Sciences,1990,1/3,1934-06-16,1934,,USA
+667,Octavio Paz,male,Literature,1990,1,1914-03-31,1914,1998-04-19,Mexico
+552,Mikhail Gorbachev,male,Peace,1990,1,1931-03-02,1931,2022-08-30,Russia
+139,Henry W. Kendall,male,Physics,1990,1/3,1926-12-09,1926,1999-02-15,USA
+138,Jerome I. Friedman,male,Physics,1990,1/3,1930-03-28,1930,,USA
+140,Richard E. Taylor,male,Physics,1990,1/3,1929-11-02,1929,2018-02-22,Canada
+443,E. Donnall Thomas,male,Physiology or Medicine,1990,1/2,1920-03-15,1920,2012-10-20,USA
+442,Joseph E. Murray,male,Physiology or Medicine,1990,1/2,1919-04-01,1919,2012-11-26,USA
+276,Richard R. Ernst,male,Chemistry,1991,1,1933-08-14,1933,2021-06-04,Switzerland
+707,Ronald H. Coase,male,Economic Sciences,1991,1,1910-12-29,1910,2013-09-02,United Kingdom
+668,Nadine Gordimer,female,Literature,1991,1,1923-11-20,1923,2014-07-13,South Africa
+553,Aung San Suu Kyi,female,Peace,1991,1,1945-06-19,1945,,Myanmar
+141,Pierre-Gilles de Gennes,male,Physics,1991,1,1932-10-24,1932,2007-05-18,France
+445,Bert Sakmann,male,Physiology or Medicine,1991,1/2,1942-06-12,1942,,Germany
+444,Erwin Neher,male,Physiology or Medicine,1991,1/2,1944-03-20,1944,,Germany
+277,Rudolph A. Marcus,male,Chemistry,1992,1,1923-07-21,1923,2026-07-16,Canada
+708,Gary Becker,male,Economic Sciences,1992,1,1930-12-02,1930,2014-05-03,USA
+669,Derek Walcott,male,Literature,1992,1,1930-01-23,1930,2017-03-17,Saint Lucia
+554,Rigoberta Menchú Tum,female,Peace,1992,1,1959-01-09,1959,,Guatemala
+142,Georges Charpak,male,Physics,1992,1,1924-08-01,1924,2010-09-29,Poland
+446,Edmond H. Fischer,male,Physiology or Medicine,1992,1/2,1920-04-06,1920,2021-08-27,China
+447,Edwin G. Krebs,male,Physiology or Medicine,1992,1/2,1918-06-06,1918,2009-12-21,USA
+278,Kary B. Mullis,male,Chemistry,1993,1/2,1944-12-28,1944,2019-08-07,USA
+279,Michael Smith,male,Chemistry,1993,1/2,1932-04-26,1932,2000-10-04,United Kingdom
+710,Douglass C. North,male,Economic Sciences,1993,1/2,1920-11-05,1920,2015-11-23,USA
+709,Robert W. Fogel,male,Economic Sciences,1993,1/2,1927-07-01,1927,2013-06-11,USA
+670,Toni Morrison,female,Literature,1993,1,1931-02-18,1931,2019-08-05,USA
+556,F.W. de Klerk,male,Peace,1993,1/2,1936-03-18,1936,2021-11-11,South Africa
+555,Nelson Mandela,male,Peace,1993,1/2,1918-07-18,1918,2013-12-05,South Africa
+144,Joseph H. Taylor Jr.,male,Physics,1993,1/2,1941-03-29,1941,,USA
+143,Russell A. Hulse,male,Physics,1993,1/2,1950-11-28,1950,,USA
+449,Phillip A. Sharp,male,Physiology or Medicine,1993,1/2,1944-06-06,1944,,USA
+448,Richard J. Roberts,male,Physiology or Medicine,1993,1/2,1943-09-06,1943,,United Kingdom
+280,George A. Olah,male,Chemistry,1994,1,1927-05-22,1927,2017-03-08,Hungary
+711,John C. Harsanyi,male,Economic Sciences,1994,1/3,1920-05-29,1920,2000-08-09,Hungary
+712,John F. Nash Jr.,male,Economic Sciences,1994,1/3,1928-06-13,1928,2015-05-23,USA
+713,Reinhard Selten,male,Economic Sciences,1994,1/3,1930-10-05,1930,2016-08-23,Poland
+671,Kenzaburo Oe,male,Literature,1994,1,1935-01-31,1935,2023-03-03,Japan
+558,Shimon Peres,male,Peace,1994,1/3,1923-08-16,1923,2016-09-28,Belarus
+557,Yasser Arafat,male,Peace,1994,1/3,1929-08-24,1929,2004-11-11,Egypt
+559,Yitzhak Rabin,male,Peace,1994,1/3,1922-03-01,1922,1995-11-04,Israel
+145,Bertram N. Brockhouse,male,Physics,1994,1/2,1918-07-15,1918,2003-10-13,Canada
+146,Clifford G. Shull,male,Physics,1994,1/2,1915-09-23,1915,2001-03-31,USA
+450,Alfred G. Gilman,male,Physiology or Medicine,1994,1/2,1941-07-01,1941,2015-12-23,USA
+451,Martin Rodbell,male,Physiology or Medicine,1994,1/2,1925-12-01,1925,1998-12-07,USA
+283,F. Sherwood Rowland,male,Chemistry,1995,1/3,1927-06-28,1927,2012-03-10,USA
+282,Mario J. Molina,male,Chemistry,1995,1/3,1943-03-19,1943,2020-10-07,Mexico
+281,Paul J. Crutzen,male,Chemistry,1995,1/3,1933-12-03,1933,2021-01-28,Netherlands
+714,Robert E. Lucas Jr.,male,Economic Sciences,1995,1,1937-09-15,1937,2023-05-15,USA
+672,Seamus Heaney,male,Literature,1995,1,1939-04-13,1939,2013-08-30,United Kingdom
+560,Joseph Rotblat,male,Peace,1995,1/2,1908-11-04,1908,2005-08-31,Poland
+561,Pugwash Conferences on Science and World Affairs,org,Peace,1995,1/2,,,,
+148,Frederick Reines,male,Physics,1995,1/2,1918-03-16,1918,1998-08-26,USA
+147,Martin L. Perl,male,Physics,1995,1/2,1927-06-24,1927,2014-09-30,USA
+453,Christiane Nüsslein-Volhard,female,Physiology or Medicine,1995,1/3,1942-10-20,1942,,Germany
+452,Edward B. Lewis,male,Physiology or Medicine,1995,1/3,1918-05-20,1918,2004-07-21,USA
+454,Eric F. Wieschaus,male,Physiology or Medicine,1995,1/3,1947-06-08,1947,,USA
+286,Richard E. Smalley,male,Chemistry,1996,1/3,1943-06-06,1943,2005-10-28,USA
+284,Robert F. Curl Jr.,male,Chemistry,1996,1/3,1933-08-23,1933,2022-07-03,USA
+285,Sir Harold Kroto,male,Chemistry,1996,1/3,1939-10-07,1939,2016-04-30,United Kingdom
+715,James A. Mirrlees,male,Economic Sciences,1996,1/2,1936-07-05,1936,2018-08-29,United Kingdom
+716,William Vickrey,male,Economic Sciences,1996,1/2,1914-06-21,1914,1996-10-11,Canada
+673,Wisława Szymborska,female,Literature,1996,1,1923-07-02,1923,2012-02-01,Poland
+562,Carlos Filipe Ximenes Belo,male,Peace,1996,1/2,1948-02-03,1948,,East Timor
+563,José Ramos-Horta,male,Peace,1996,1/2,1949-12-26,1949,,East Timor
+149,David M. Lee,male,Physics,1996,1/3,1931-01-20,1931,,USA
+150,Douglas D. Osheroff,male,Physics,1996,1/3,1945-08-01,1945,,USA
+151,Robert C. Richardson,male,Physics,1996,1/3,1937-06-26,1937,2013-02-19,USA
+455,Peter C. Doherty,male,Physiology or Medicine,1996,1/2,1940-10-15,1940,,Australia
+456,Rolf M. Zinkernagel,male,Physiology or Medicine,1996,1/2,1944-01-06,1944,,Switzerland
+289,Jens C. Skou,male,Chemistry,1997,1/2,1918-10-08,1918,2018-05-28,Denmark
+288,John E. Walker,male,Chemistry,1997,1/4,1941-01-07,1941,,United Kingdom
+287,Paul D. Boyer,male,Chemistry,1997,1/4,1918-07-31,1918,2018-06-02,USA
+718,Myron Scholes,male,Economic Sciences,1997,1/2,1941-07-01,1941,,Canada
+717,Robert C. Merton,male,Economic Sciences,1997,1/2,1944-07-31,1944,,USA
+674,Dario Fo,male,Literature,1997,1,1926-03-24,1926,2016-10-13,Italy
+564,International Campaign to Ban Landmines,org,Peace,1997,1/2,,,,
+565,Jody Williams,female,Peace,1997,1/2,1950-10-09,1950,,USA
+153,Claude Cohen-Tannoudji,male,Physics,1997,1/3,1933-04-01,1933,2026-10-22,Algeria
+152,Steven Chu,male,Physics,1997,1/3,1948-02-28,1948,,USA
+154,William D. Phillips,male,Physics,1997,1/3,1948-11-05,1948,,USA
+457,Stanley B. Prusiner,male,Physiology or Medicine,1997,1,1942-05-28,1942,,USA
+291,John Pople,male,Chemistry,1998,1/2,1925-10-31,1925,2004-03-15,United Kingdom
+290,Walter Kohn,male,Chemistry,1998,1/2,1923-03-09,1923,2016-04-19,Austria
+719,Amartya Sen,male,Economic Sciences,1998,1,1933-11-03,1933,,India
+675,José Saramago,male,Literature,1998,1,1922-11-16,1922,2010-06-18,Portugal
+567,David Trimble,male,Peace,1998,1/2,1944-10-15,1944,2022-07-25,United Kingdom
+566,John Hume,male,Peace,1998,1/2,1937-01-18,1937,2020-08-03,United Kingdom
+157,Daniel C. Tsui,male,Physics,1998,1/3,1939-02-28,1939,,China
+156,Horst L. Störmer,male,Physics,1998,1/3,1949-04-06,1949,,Germany
+155,Robert B. Laughlin,male,Physics,1998,1/3,1950-11-01,1950,,USA
+460,Ferid Murad,male,Physiology or Medicine,1998,1/3,1936-09-14,1936,2023-09-04,USA
+459,Louis J. Ignarro,male,Physiology or Medicine,1998,1/3,1941-05-31,1941,,USA
+458,Robert F. Furchgott,male,Physiology or Medicine,1998,1/3,1916-06-04,1916,2009-05-19,USA
+292,Ahmed Zewail,male,Chemistry,1999,1,1946-02-26,1946,2016-08-02,Egypt
+720,Robert Mundell,male,Economic Sciences,1999,1,1932-10-24,1932,2021-04-04,Canada
+676,Günter Grass,male,Literature,1999,1,1927-10-16,1927,2015-04-13,Poland
+568,Doctors Without Borders,org,Peace,1999,1,,,,
+158,Gerardus 't Hooft,male,Physics,1999,1/2,1946-07-05,1946,,Netherlands
+159,Martinus J.G. Veltman,male,Physics,1999,1/2,1931-06-27,1931,2021-01-04,Netherlands
+461,Günter Blobel,male,Physiology or Medicine,1999,1,1936-05-21,1936,2018-02-18,Poland
+729,Alan Heeger,male,Chemistry,2000,1/3,1936-01-22,1936,,USA
+730,Alan MacDiarmid,male,Chemistry,2000,1/3,1927-04-14,1927,2007-02-07,New Zealand
+731,Hideki Shirakawa,male,Chemistry,2000,1/3,1936-08-20,1936,2026-08-24,Japan
+733,Daniel L. McFadden,male,Economic Sciences,2000,1/2,1937-07-29,1937,,USA
+732,James J. Heckman,male,Economic Sciences,2000,1/2,1944-04-19,1944,,USA
+734,Gao Xingjian,male,Literature,2000,1,1940-01-04,1940,,China
+725,Kim Dae-jung,male,Peace,2000,1,1924-01-08,1924,2009-08-18,South Korea
+727,Herbert Kroemer,male,Physics,2000,1/4,1928-08-25,1928,2024-03-08,Germany
+728,Jack Kilby,male,Physics,2000,1/2,1923-11-08,1923,2005-06-20,USA
+726,Zhores Alferov,male,Physics,2000,1/4,1930-03-15,1930,2019-03-01,Belarus
+722,Arvid Carlsson,male,Physiology or Medicine,2000,1/3,1923-01-25,1923,2018-06-29,Sweden
+724,Eric Kandel,male,Physiology or Medicine,2000,1/3,1929-11-07,1929,,Austria
+723,Paul Greengard,male,Physiology or Medicine,2000,1/3,1925-12-11,1925,2019-04-13,USA
+743,K. Barry Sharpless,male,Chemistry,2001,1/2,1941-04-28,1941,,USA
+742,Ryoji Noyori,male,Chemistry,2001,1/4,1938-09-03,1938,,Japan
+741,William Knowles,male,Chemistry,2001,1/4,1917-06-01,1917,2012-06-13,USA
+745,A. Michael Spence,male,Economic Sciences,2001,1/3,1943-11-07,1943,,USA
+744,George A. Akerlof,male,Economic Sciences,2001,1/3,1940-06-17,1940,,USA
+746,Joseph E. Stiglitz,male,Economic Sciences,2001,1/3,1943-02-09,1943,,USA
+747,V. S. Naipaul,male,Literature,2001,1,1932-08-17,1932,2018-08-11,Trinidad and Tobago
+749,Kofi Annan,male,Peace,2001,1/2,1938-04-08,1938,2018-08-18,Ghana
+748,United Nations,org,Peace,2001,1/2,,,,
+740,Carl Wieman,male,Physics,2001,1/3,1951-03-26,1951,,USA
+738,Eric Cornell,male,Physics,2001,1/3,1961-12-19,1961,,USA
+739,Wolfgang Ketterle,male,Physics,2001,1/3,1957-10-21,1957,,Germany
+735,Leland Hartwell,male,Physiology or Medicine,2001,1/3,1939-10-30,1939,,USA
+737,Sir Paul Nurse,male,Physiology or Medicine,2001,1/3,1949-01-25,1949,,United Kingdom
+736,Tim Hunt,male,Physiology or Medicine,2001,1/3,1943-02-19,1943,,United Kingdom
+756,John B. Fenn,male,Chemistry,2002,1/4,1917-06-15,1917,2010-12-10,USA
+757,Koichi Tanaka,male,Chemistry,2002,1/4,1959-08-03,1959,,Japan
+758,Kurt Wüthrich,male,Chemistry,2002,1/2,1938-10-04,1938,,Switzerland
+759,Daniel Kahneman,male,Economic Sciences,2002,1/2,1934-03-05,1934,2024-03-27,Israel
+760,Vernon L. Smith,male,Economic Sciences,2002,1/2,1927-01-01,1927,,USA
+761,Imre Kertész,male,Literature,2002,1,1929-11-09,1929,2016-03-31,Hungary
+762,Jimmy Carter,male,Peace,2002,1,1924-10-01,1924,2024-12-29,USA
+754,Masatoshi Koshiba,male,Physics,2002,1/4,1926-09-19,1926,2020-11-12,Japan
+753,Raymond Davis Jr.,male,Physics,2002,1/4,1914-10-14,1914,2006-05-31,USA
+755,Riccardo Giacconi,male,Physics,2002,1/2,1931-10-06,1931,2018-12-16,Italy
+751,H. Robert Horvitz,male,Physiology or Medicine,2002,1/3,1947-05-08,1947,,USA
+752,John E. Sulston,male,Physiology or Medicine,2002,1/3,1942-03-27,1942,2018-03-06,United Kingdom
+750,Sydney Brenner,male,Physiology or Medicine,2002,1/3,1927-01-13,1927,2019-04-05,South Africa
+769,Peter Agre,male,Chemistry,2003,1/2,1949-01-30,1949,,USA
+770,Roderick MacKinnon,male,Chemistry,2003,1/2,1956-02-19,1956,,USA
+772,Clive W.J. Granger,male,Economic Sciences,2003,1/2,1934-09-04,1934,2009-05-27,United Kingdom
+771,Robert F. Engle III,male,Economic Sciences,2003,1/2,1942-11-10,1942,,USA
+763,J. M. Coetzee,male,Literature,2003,1,1940-02-09,1940,,South Africa
+773,Shirin Ebadi,female,Peace,2003,1,1947-06-21,1947,,Iran
+766,Alexei Abrikosov,male,Physics,2003,1/3,1928-06-25,1928,2017-03-29,Russia
+768,Anthony J. Leggett,male,Physics,2003,1/3,1938-03-26,1938,2026-03-08,United Kingdom
+767,Vitaly L. Ginzburg,male,Physics,2003,1/3,1916-10-04,1916,2009-11-08,Russia
+764,Paul C. Lauterbur,male,Physiology or Medicine,2003,1/2,1929-05-06,1929,2007-03-27,USA
+765,Sir Peter Mansfield,male,Physiology or Medicine,2003,1/2,1933-10-09,1933,2017-02-08,United Kingdom
+779,Aaron Ciechanover,male,Chemistry,2004,1/3,1947-10-01,1947,,Israel
+780,Avram Hershko,male,Chemistry,2004,1/3,1937-12-31,1937,,Hungary
+781,Irwin Rose,male,Chemistry,2004,1/3,1926-07-16,1926,2015-06-03,USA
+787,Edward C. Prescott,male,Economic Sciences,2004,1/2,1940-12-26,1940,2022-11-06,USA
+786,Finn E. Kydland,male,Economic Sciences,2004,1/2,1943-12-01,1943,,Norway
+782,Elfriede Jelinek,female,Literature,2004,1,1946-10-20,1946,,Austria
+783,Wangari Maathai,female,Peace,2004,1,1940-04-01,1940,2011-09-25,Kenya
+776,David J. Gross,male,Physics,2004,1/3,1941-02-19,1941,,USA
+778,Frank Wilczek,male,Physics,2004,1/3,1951-05-15,1951,,USA
+777,H. David Politzer,male,Physics,2004,1/3,1949-08-31,1949,,USA
+775,Linda B. Buck,female,Physiology or Medicine,2004,1/2,1947-01-29,1947,,USA
+774,Richard Axel,male,Physiology or Medicine,2004,1/2,1946-07-02,1946,,USA
+796,Richard R. Schrock,male,Chemistry,2005,1/3,1945-01-04,1945,,USA
+795,Robert H. Grubbs,male,Chemistry,2005,1/3,1942-02-27,1942,2021-12-19,USA
+794,Yves Chauvin,male,Chemistry,2005,1/3,1930-10-10,1930,2015-01-27,Belgium
+799,Robert J. Aumann,male,Economic Sciences,2005,1/2,1930-06-08,1930,,Germany
+800,Thomas C. Schelling,male,Economic Sciences,2005,1/2,1921-04-14,1921,2016-12-13,USA
+801,Harold Pinter,male,Literature,2005,1,1930-10-10,1930,2008-12-24,United Kingdom
+797,International Atomic Energy Agency,org,Peace,2005,1/2,,,,
+798,Mohamed ElBaradei,male,Peace,2005,1/2,1942-06-17,1942,,Egypt
+792,John L. Hall,male,Physics,2005,1/4,1934-08-21,1934,,USA
+791,Roy J. Glauber,male,Physics,2005,1/2,1925-09-01,1925,2018-12-26,USA
+793,Theodor W. Hänsch,male,Physics,2005,1/4,1941-10-30,1941,,Germany
+789,Barry J. Marshall,male,Physiology or Medicine,2005,1/2,1951-09-30,1951,,Australia
+790,J. Robin Warren,male,Physiology or Medicine,2005,1/2,1937-06-11,1937,2024-07-23,Australia
+806,Roger D. Kornberg,male,Chemistry,2006,1,1947-04-24,1947,,USA
+807,Edmund S. Phelps,male,Economic Sciences,2006,1,1933-07-26,1933,2026-05-15,USA
+808,Orhan Pamuk,male,Literature,2006,1,1952-06-07,1952,,Turkey
+810,Grameen Bank,org,Peace,2006,1/2,,,,
+809,Muhammad Yunus,male,Peace,2006,1/2,1940-06-28,1940,,Bangladesh
+805,George F. Smoot,male,Physics,2006,1/2,1945-02-20,1945,2025-09-18,USA
+804,John C. Mather,male,Physics,2006,1/2,1946-08-07,1946,,USA
+802,Andrew Z. Fire,male,Physiology or Medicine,2006,1/2,1959-04-27,1959,,USA
+803,Craig C. Mello,male,Physiology or Medicine,2006,1/2,1960-10-18,1960,,USA
+816,Gerhard Ertl,male,Chemistry,2007,1,1936-10-10,1936,,Germany
+821,Eric S. Maskin,male,Economic Sciences,2007,1/3,1950-12-12,1950,,USA
+820,Leonid Hurwicz,male,Economic Sciences,2007,1/3,1917-08-21,1917,2008-06-24,Russia
+822,Roger B. Myerson,male,Economic Sciences,2007,1/3,1951-03-29,1951,,USA
+817,Doris Lessing,female,Literature,2007,1,1919-10-22,1919,2013-11-17,Iran
+819,Al Gore,male,Peace,2007,1/2,1948-03-31,1948,,USA
+818,Intergovernmental Panel on Climate Change,org,Peace,2007,1/2,,,,
+814,Albert Fert,male,Physics,2007,1/2,1938-03-07,1938,,France
+815,Peter Grünberg,male,Physics,2007,1/2,1939-05-18,1939,2018-04-09,Czech Republic
+811,Mario R. Capecchi,male,Physiology or Medicine,2007,1/3,1937-10-06,1937,,Italy
+813,Oliver Smithies,male,Physiology or Medicine,2007,1/3,1925-06-23,1925,2017-01-10,United Kingdom
+812,Sir Martin J. Evans,male,Physiology or Medicine,2007,1/3,1941-01-01,1941,,United Kingdom
+830,Martin Chalfie,male,Chemistry,2008,1/3,1947-01-15,1947,,USA
+829,Osamu Shimomura,male,Chemistry,2008,1/3,1928-08-27,1928,2018-10-19,Japan
+831,Roger Y. Tsien,male,Chemistry,2008,1/3,1952-02-01,1952,2016-08-24,USA
+834,Paul Krugman,male,Economic Sciences,2008,1,1953-02-28,1953,,USA
+832,Jean-Marie Gustave Le Clézio,male,Literature,2008,1,1940-04-13,1940,,France
+833,Martti Ahtisaari,male,Peace,2008,1,1937-06-23,1937,2023-10-16,Finland
+827,Makoto Kobayashi,male,Physics,2008,1/4,1944-04-07,1944,,Japan
+828,Toshihide Maskawa,male,Physics,2008,1/4,1940-02-07,1940,2021-07-23,Japan
+826,Yoichiro Nambu,male,Physics,2008,1/2,1921-01-18,1921,2015-07-05,Japan
+824,Françoise Barré-Sinoussi,female,Physiology or Medicine,2008,1/4,1947-07-30,1947,,France
+823,Harald zur Hausen,male,Physiology or Medicine,2008,1/2,1936-03-11,1936,2023-05-28,Germany
+825,Luc Montagnier,male,Physiology or Medicine,2008,1/4,1932-08-18,1932,2022-02-08,France
+843,Ada E. Yonath,female,Chemistry,2009,1/3,1939-06-22,1939,2026-08-31,Israel
+842,Thomas A. Steitz,male,Chemistry,2009,1/3,1940-08-23,1940,2018-08-23,USA
+841,Venkatraman Ramakrishnan,male,Chemistry,2009,1/3,,1952,,India
+846,Elinor Ostrom,female,Economic Sciences,2009,1/2,1933-08-07,1933,2012-06-12,USA
+847,Oliver E. Williamson,male,Economic Sciences,2009,1/2,1932-09-27,1932,,USA
+844,Herta Müller,female,Literature,2009,1,1953-08-17,1953,,Romania
+845,Barack H. Obama,male,Peace,2009,1,1961-08-04,1961,,USA
+838,Charles K. Kao,male,Physics,2009,1/2,1933-11-04,1933,2018-09-23,China
+840,George E. Smith,male,Physics,2009,1/4,1930-05-10,1930,2025-05-28,USA
+839,Willard S. Boyle,male,Physics,2009,1/4,1924-08-19,1924,2011-05-07,Canada
+836,Carol W. Greider,female,Physiology or Medicine,2009,1/3,1961-04-15,1961,,USA
+835,Elizabeth H. Blackburn,female,Physiology or Medicine,2009,1/3,1948-11-26,1948,,Australia
+837,Jack W. Szostak,male,Physiology or Medicine,2009,1/3,1952-11-09,1952,,United Kingdom
+853,Akira Suzuki,male,Chemistry,2010,1/3,1930-09-12,1930,,Japan
+852,Ei-ichi Negishi,male,Chemistry,2010,1/3,1935-07-14,1935,2021-06-06,China
+851,Richard F. Heck,male,Chemistry,2010,1/3,1931-08-15,1931,2015-10-09,USA
+858,Christopher A. Pissarides,male,Economic Sciences,2010,1/3,1948-02-20,1948,,Cyprus
+857,Dale T. Mortensen,male,Economic Sciences,2010,1/3,1939-02-02,1939,2014-01-09,USA
+856,Peter A. Diamond,male,Economic Sciences,2010,1/3,1940-04-29,1940,,USA
+854,Mario Vargas Llosa,male,Literature,2010,1,1936-03-28,1936,2025-04-13,Peru
+855,Liu Xiaobo,male,Peace,2010,1,1955-12-28,1955,2017-07-13,China
+849,Andre Geim,male,Physics,2010,1/2,1958-10-21,1958,,Russia
+850,Konstantin Novoselov,male,Physics,2010,1/2,1974-08-23,1974,,Russia
+848,Robert G. Edwards,male,Physiology or Medicine,2010,1,1925-09-27,1925,2013-04-10,United Kingdom
+867,Dan Shechtman,male,Chemistry,2011,1,1941-01-24,1941,,Israel
+873,Christopher A. Sims,male,Economic Sciences,2011,1/2,1942-10-21,1942,2026-03-14,USA
+872,Thomas J. Sargent,male,Economic Sciences,2011,1/2,1943-07-19,1943,,USA
+868,Tomas Tranströmer,male,Literature,2011,1,1931-04-15,1931,2015-03-26,Sweden
+869,Ellen Johnson Sirleaf,female,Peace,2011,1/3,1938-10-29,1938,,Liberia
+870,Leymah Gbowee,female,Peace,2011,1/3,1972-02-01,1972,,Liberia
+871,Tawakkol Karman,female,Peace,2011,1/3,1979-02-07,1979,,Yemen
+866,Adam G. Riess,male,Physics,2011,1/4,1969-12-16,1969,,USA
+865,Brian P. Schmidt,male,Physics,2011,1/4,1967-02-24,1967,,USA
+864,Saul Perlmutter,male,Physics,2011,1/2,,1959,,USA
+861,Bruce A. Beutler,male,Physiology or Medicine,2011,1/4,1957-12-29,1957,,USA
+862,Jules A. Hoffmann,male,Physiology or Medicine,2011,1/4,1941-08-02,1941,,Luxembourg
+863,Ralph M. Steinman,male,Physiology or Medicine,2011,1/2,1943-01-14,1943,2011-09-30,Canada
+879,Brian Kobilka,male,Chemistry,2012,1/2,1955-05-30,1955,,USA
+878,Robert J. Lefkowitz,male,Chemistry,2012,1/2,1943-04-15,1943,,USA
+882,Alvin E. Roth,male,Economic Sciences,2012,1/2,1951-12-18,1951,,USA
+883,Lloyd S. Shapley,male,Economic Sciences,2012,1/2,1923-06-02,1923,2016-03-12,USA
+880,Mo Yan,male,Literature,2012,1,1956-03-25,1956,,China
+881,European Union,org,Peace,2012,1,,,,
+877,David J. Wineland,male,Physics,2012,1/2,1944-02-24,1944,,USA
+876,Serge Haroche,male,Physics,2012,1/2,1944-09-11,1944,,Morocco
+875,Shinya Yamanaka,male,Physiology or Medicine,2012,1/2,1962-09-04,1962,,Japan
+874,Sir John B. Gurdon,male,Physiology or Medicine,2012,1/2,1933-10-02,1933,2025-10-07,United Kingdom
+891,Arieh Warshel,male,Chemistry,2013,1/3,1940-11-20,1940,,Israel
+889,Martin Karplus,male,Chemistry,2013,1/3,1930-03-15,1930,2024-12-28,Austria
+890,Michael Levitt,male,Chemistry,2013,1/3,1947-05-09,1947,,South Africa
+894,Eugene F. Fama,male,Economic Sciences,2013,1/3,1939-02-14,1939,,USA
+895,Lars Peter Hansen,male,Economic Sciences,2013,1/3,1952-10-26,1952,,USA
+896,Robert J. Shiller,male,Economic Sciences,2013,1/3,1946-03-29,1946,,USA
+892,Alice Munro,female,Literature,2013,1,1931-07-10,1931,2024-05-13,Canada
+893,Organisation for the Prohibition of Chemical Weapons,org,Peace,2013,1,,,,
+887,François Englert,male,Physics,2013,1/2,1932-11-06,1932,2026-06-18,Belgium
+888,Peter Higgs,male,Physics,2013,1/2,1929-05-29,1929,2024-04-08,United Kingdom
+884,James E. Rothman,male,Physiology or Medicine,2013,1/3,1950-11-03,1950,,USA
+885,Randy W. Schekman,male,Physiology or Medicine,2013,1/3,1948-12-30,1948,,USA
+886,Thomas C. Südhof,male,Physiology or Medicine,2013,1/3,1955-12-22,1955,,Germany
+909,Eric Betzig,male,Chemistry,2014,1/3,1960-01-13,1960,,USA
+910,Stefan W. Hell,male,Chemistry,2014,1/3,1962-12-23,1962,,Romania
+911,William E. Moerner,male,Chemistry,2014,1/3,1953-06-24,1953,,USA
+915,Jean Tirole,male,Economic Sciences,2014,1,1953-08-09,1953,,France
+912,Patrick Modiano,male,Literature,2014,1,1945-07-30,1945,,France
+913,Kailash Satyarthi,male,Peace,2014,1/2,1954-01-11,1954,,India
+914,Malala Yousafzai,female,Peace,2014,1/2,1997-07-12,1997,,Pakistan
+907,Hiroshi Amano,male,Physics,2014,1/3,1960-09-11,1960,,Japan
+906,Isamu Akasaki,male,Physics,2014,1/3,1929-01-30,1929,2021-04-01,Japan
+908,Shuji Nakamura,male,Physics,2014,1/3,1954-05-22,1954,,Japan
+905,Edvard I. Moser,male,Physiology or Medicine,2014,1/4,1962-04-27,1962,,Norway
+903,John O'Keefe,male,Physiology or Medicine,2014,1/2,1939-11-18,1939,,USA
+904,May-Britt Moser,female,Physiology or Medicine,2014,1/4,1963-01-04,1963,,Norway
+923,Aziz Sancar,male,Chemistry,2015,1/3,1946-09-08,1946,,Turkey
+922,Paul Modrich,male,Chemistry,2015,1/3,1946-06-13,1946,,USA
+921,Tomas Lindahl,male,Chemistry,2015,1/3,1938-01-28,1938,,Sweden
+926,Angus Deaton,male,Economic Sciences,2015,1,1945-10-19,1945,,United Kingdom
+924,Svetlana Alexievich,female,Literature,2015,1,1948-05-31,1948,,Ukraine
+925,National Dialogue Quartet,org,Peace,2015,1,,,,
+920,Arthur B. McDonald,male,Physics,2015,1/2,1943-08-29,1943,,Canada
+919,Takaaki Kajita,male,Physics,2015,1/2,1959-03-09,1959,,Japan
+917,Satoshi Ōmura,male,Physiology or Medicine,2015,1/4,1935-07-12,1935,,Japan
+918,Tu Youyou,female,Physiology or Medicine,2015,1/2,1930-12-30,1930,,China
+916,William C. Campbell,male,Physiology or Medicine,2015,1/4,1930-06-28,1930,,Ireland
+933,Bernard L. Feringa,male,Chemistry,2016,1/3,1951-05-18,1951,,Netherlands
+931,Jean-Pierre Sauvage,male,Chemistry,2016,1/3,1944-10-21,1944,,France
+932,Sir J. Fraser Stoddart,male,Chemistry,2016,1/3,1942-05-24,1942,2024-12-30,United Kingdom
+936,Bengt Holmström,male,Economic Sciences,2016,1/2,1949-04-18,1949,,Finland
+935,Oliver Hart,male,Economic Sciences,2016,1/2,1948-10-09,1948,,United Kingdom
+937,Bob Dylan,male,Literature,2016,1,1941-05-24,1941,,USA
+934,Juan Manuel Santos,male,Peace,2016,1,1951-08-10,1951,,Colombia
+928,David J. Thouless,male,Physics,2016,1/2,1934-09-21,1934,2019-04-06,United Kingdom
+929,F. Duncan M. Haldane,male,Physics,2016,1/4,1951-09-14,1951,,United Kingdom
+930,J. Michael Kosterlitz,male,Physics,2016,1/4,1943-06-22,1943,,United Kingdom
+927,Yoshinori Ohsumi,male,Physiology or Medicine,2016,1,1945-02-09,1945,,Japan
+944,Jacques Dubochet,male,Chemistry,2017,1/3,1942-06-08,1942,,Switzerland
+945,Joachim Frank,male,Chemistry,2017,1/3,1940-09-12,1940,,Germany
+946,Richard Henderson,male,Chemistry,2017,1/3,1945-07-19,1945,,United Kingdom
+949,Richard H. Thaler,male,Economic Sciences,2017,1,1945-09-12,1945,,USA
+947,Kazuo Ishiguro,male,Literature,2017,1,1954-11-08,1954,,Japan
+948,International Campaign to Abolish Nuclear Weapons,org,Peace,2017,1,,,,
+942,Barry C. Barish,male,Physics,2017,1/4,1936-01-27,1936,,USA
+943,Kip S. Thorne,male,Physics,2017,1/4,1940-06-01,1940,,USA
+941,Rainer Weiss,male,Physics,2017,1/2,1932-09-29,1932,2025-08-25,Germany
+938,Jeffrey C. Hall,male,Physiology or Medicine,2017,1/3,1945-05-03,1945,,USA
+939,Michael Rosbash,male,Physiology or Medicine,2017,1/3,1944-03-07,1944,,USA
+940,Michael W. Young,male,Physiology or Medicine,2017,1/3,1949-03-28,1949,,USA
+963,Frances H. Arnold,female,Chemistry,2018,1/2,1956-07-25,1956,,USA
+964,George P. Smith,male,Chemistry,2018,1/4,1941-03-10,1941,,USA
+965,Sir Gregory P. Winter,male,Chemistry,2018,1/4,1951-04-14,1951,,United Kingdom
+969,Paul M. Romer,male,Economic Sciences,2018,1/2,,1955,,USA
+968,William D. Nordhaus,male,Economic Sciences,2018,1/2,1941-05-31,1941,2026-10-30,USA
+979,Olga Tokarczuk,female,Literature,2018,1,1962-01-29,1962,,Poland
+966,Denis Mukwege,male,Peace,2018,1/2,1955-03-01,1955,,Democratic Republic of the Congo
+967,Nadia Murad,female,Peace,2018,1/2,1993-03-10,1993,,Iraq
+960,Arthur Ashkin,male,Physics,2018,1/2,1922-09-02,1922,2020-09-21,USA
+962,Donna Strickland,female,Physics,2018,1/4,1959-05-27,1959,,Canada
+961,Gérard Mourou,male,Physics,2018,1/4,1944-06-22,1944,,France
+958,James P. Allison,male,Physiology or Medicine,2018,1/2,1948-08-07,1948,,USA
+959,Tasuku Honjo,male,Physiology or Medicine,2018,1/2,1942-01-27,1942,,Japan
+978,Akira Yoshino,male,Chemistry,2019,1/3,1948-01-30,1948,,Japan
+976,John B. Goodenough,male,Chemistry,2019,1/3,1922-07-25,1922,2023-06-25,Germany
+977,M. Stanley Whittingham,male,Chemistry,2019,1/3,1941-12-22,1941,,United Kingdom
+982,Abhijit Banerjee,male,Economic Sciences,2019,1/3,1961-02-21,1961,,India
+983,Esther Duflo,female,Economic Sciences,2019,1/3,1972-10-25,1972,,France
+984,Michael Kremer,male,Economic Sciences,2019,1/3,1964-11-12,1964,,USA
+980,Peter Handke,male,Literature,2019,1,1942-12-06,1942,,Austria
+981,Abiy Ahmed Ali,male,Peace,2019,1,1976-08-15,1976,,Ethiopia
+975,Didier Queloz,male,Physics,2019,1/4,1966-02-23,1966,,Switzerland
+973,James Peebles,male,Physics,2019,1/2,1935-04-25,1935,,Canada
+974,Michel Mayor,male,Physics,2019,1/4,1942-01-12,1942,,Switzerland
+972,Gregg L. Semenza,male,Physiology or Medicine,2019,1/3,1956-07-12,1956,,USA
+971,Sir Peter J. Ratcliffe,male,Physiology or Medicine,2019,1/3,1954-05-14,1954,,United Kingdom
+970,William G. Kaelin Jr,male,Physiology or Medicine,2019,1/3,1957-11-23,1957,,USA
+991,Emmanuelle Charpentier,female,Chemistry,2020,1/2,1968-12-11,1968,,France
+992,Jennifer A. Doudna,female,Chemistry,2020,1/2,1964-02-19,1964,,USA
+995,Paul R. Milgrom,male,Economic Sciences,2020,1/2,1948-04-20,1948,,USA
+996,Robert B. Wilson,male,Economic Sciences,2020,1/2,1937-05-16,1937,,USA
+993,Louise Glück,female,Literature,2020,1,1943-04-22,1943,2023-10-13,USA
+994,World Food Programme,org,Peace,2020,1,,,,
+990,Andrea Ghez,female,Physics,2020,1/4,1965-06-16,1965,,USA
+989,Reinhard Genzel,male,Physics,2020,1/4,1952-03-24,1952,,Germany
+988,Roger Penrose,male,Physics,2020,1/2,1931-08-08,1931,,United Kingdom
+987,Charles M. Rice,male,Physiology or Medicine,2020,1/3,1952-08-25,1952,,USA
+985,Harvey J. Alter,male,Physiology or Medicine,2020,1/3,1935-09-12,1935,,USA
+986,Michael Houghton,male,Physiology or Medicine,2020,1/3,,1949,,United Kingdom
+1002,Benjamin List,male,Chemistry,2021,1/2,1968-01-11,1968,,Germany
+1003,David W.C. MacMillan,male,Chemistry,2021,1/2,1968-03-16,1968,,United Kingdom
+1007,David Card,male,Economic Sciences,2021,1/2,,1956,,Canada
+1009,Guido W. Imbens,male,Economic Sciences,2021,1/4,1963-09-03,1963,,Netherlands
+1008,Joshua D. Angrist,male,Economic Sciences,2021,1/4,1960-09-18,1960,,USA
+1004,Abdulrazak Gurnah,male,Literature,2021,1,,1948,,
+1006,Dmitry Muratov,male,Peace,2021,1/2,1961-10-29,1961,,Russia
+1005,Maria Ressa,female,Peace,2021,1/2,1963-10-02,1963,,Philippines
+1001,Giorgio Parisi,male,Physics,2021,1/2,1948-08-04,1948,,Italy
+1000,Klaus Hasselmann,male,Physics,2021,1/4,1931-10-25,1931,,Germany
+999,Syukuro Manabe,male,Physics,2021,1/4,1931-09-21,1931,,Japan
+998,Ardem Patapoutian,male,Physiology or Medicine,2021,1/2,1967-10-01,1967,,Lebanon
+997,David Julius,male,Physiology or Medicine,2021,1/2,1955-11-04,1955,,USA
+1015,Carolyn Bertozzi,female,Chemistry,2022,1/3,1966-10-10,1966,,USA
+743,K. Barry Sharpless,male,Chemistry,2022,1/3,1941-04-28,1941,,USA
+1016,Morten Meldal,male,Chemistry,2022,1/3,1954-01-16,1954,,Denmark
+1021,Ben Bernanke,male,Economic Sciences,2022,1/3,1953-12-13,1953,,USA
+1022,Douglas Diamond,male,Economic Sciences,2022,1/3,1953-10-25,1953,,USA
+1023,Philip Dybvig,male,Economic Sciences,2022,1/3,1955-05-22,1955,,USA
+1017,Annie Ernaux,female,Literature,2022,1,1940-09-01,1940,,France
+1018,Ales Bialiatski,male,Peace,2022,1/3,1962-09-25,1962,,Russia
+1020,Center for Civil Liberties,org,Peace,2022,1/3,,,,
+1019,Memorial,org,Peace,2022,1/3,,,,
+1012,Alain Aspect,male,Physics,2022,1/3,1947-06-15,1947,,France
+1014,Anton Zeilinger,male,Physics,2022,1/3,1945-05-20,1945,,Austria
+1013,John Clauser,male,Physics,2022,1/3,1942-12-01,1942,,USA
+1011,Svante Pääbo,male,Physiology or Medicine,2022,1,1955-04-20,1955,,Sweden
+1031,Aleksey Yekimov,male,Chemistry,2023,1/3,,1945,,Russia
+1030,Louis Brus,male,Chemistry,2023,1/3,,1943,2026-01-11,USA
+1029,Moungi Bawendi,male,Chemistry,2023,1/3,,1961,,France
+1034,Claudia Goldin,female,Economic Sciences,2023,1,1946-05-14,1946,,USA
+1032,Jon Fosse,male,Literature,2023,1,1959-09-29,1959,,Norway
+1033,Narges Mohammadi,female,Peace,2023,1,1972-04-21,1972,,Iran
+1028,Anne L’Huillier,female,Physics,2023,1/3,1958-08-16,1958,,France
+1027,Ferenc Krausz,male,Physics,2023,1/3,1962-05-17,1962,,Hungary
+1026,Pierre Agostini,male,Physics,2023,1/3,1941-07-23,1941,,Tunisia
+1025,Drew Weissman,male,Physiology or Medicine,2023,1/2,1959-09-07,1959,,USA
+1024,Katalin Karikó,female,Physiology or Medicine,2023,1/2,1955-01-17,1955,,Hungary
+1039,David Baker,male,Chemistry,2024,1/2,,1962,,USA
+1040,Demis Hassabis,male,Chemistry,2024,1/4,1976-07-27,1976,,United Kingdom
+1041,John Jumper,male,Chemistry,2024,1/4,,1985,,USA
+1044,Daron Acemoglu,male,Economic Sciences,2024,1/3,1967-09-03,1967,,Turkey
+1046,James A. Robinson,male,Economic Sciences,2024,1/3,,1960,,
+1045,Simon Johnson,male,Economic Sciences,2024,1/3,,1963,,United Kingdom
+1042,Han Kang,female,Literature,2024,1,1970-11-27,1970,,South Korea
+1043,Nihon Hidankyo,org,Peace,2024,1,,,,
+1038,Geoffrey Hinton,male,Physics,2024,1/2,1947-12-06,1947,,United Kingdom
+1037,John J. Hopfield,male,Physics,2024,1/2,1933-07-15,1933,,USA
+1036,Gary Ruvkun,male,Physiology or Medicine,2024,1/2,,1952,,USA
+1035,Victor Ambros,male,Physiology or Medicine,2024,1/2,1953-12-01,1953,,USA
+1055,Omar M. Yaghi,male,Chemistry,2025,1/3,1965-02-09,1965,,Jordan
+1054,Richard Robson,male,Chemistry,2025,1/3,1937-06-04,1937,,United Kingdom
+1053,Susumu Kitagawa,male,Chemistry,2025,1/3,1951-07-04,1951,,Japan
+1058,Joel Mokyr,male,Economic Sciences,2025,1/2,1946-07-26,1946,,Netherlands
+1060,Peter Howitt,male,Economic Sciences,2025,1/4,1946-05-31,1946,,Canada
+1059,Philippe Aghion,male,Economic Sciences,2025,1/4,1956-08-17,1956,,France
+1056,László Krasznahorkai,male,Literature,2025,1,1954-01-05,1954,,Hungary
+1057,Maria Corina Machado,female,Peace,2025,1,,1967,,Venezuela
+1050,John Clarke,male,Physics,2025,1/3,,1942,,United Kingdom
+1052,John M. Martinis,male,Physics,2025,1/3,,1958,,
+1051,Michel H. Devoret,male,Physics,2025,1/3,,1953,,France
+1048,Fred Ramsdell,male,Physiology or Medicine,2025,1/3,1960-12-04,1960,,USA
+1047,Mary E. Brunkow,female,Physiology or Medicine,2025,1/3,1961-04-23,1961,,USA
+1049,Shimon Sakaguchi,male,Physiology or Medicine,2025,1/3,1951-01-19,1951,,Japan
+1065,Henri B. Kagan,male,Chemistry,2026,1/2,1930-12-15,1930,,France
+1066,Kenso Soai,male,Chemistry,2026,1/2,,1950,,Japan
+1070,Michael Woodford,male,Economic Sciences,2026,1/2,1955-11-04,1955,,USA
+1069,Robert E. Hall,male,Economic Sciences,2026,1/2,,1943,,USA
+1067,Anne Carson,female,Literature,2026,1,1950-06-21,1950,,Canada
+1068,Navi Pillay,female,Peace,2026,1,1941-09-23,1941,,South Africa
+1064,Francis Halzen,male,Physics,2026,1,1944-03-23,1944,,Belgium
+1063,Georg Nagel,male,Physiology or Medicine,2026,1/3,1953-08-24,1953,,Germany
+1061,Karl Deisseroth,male,Physiology or Medicine,2026,1/3,1971-11-18,1971,,USA
+1062,Peter Hegemann,male,Physiology or Medicine,2026,1/3,1954-12-11,1954,,Germany
